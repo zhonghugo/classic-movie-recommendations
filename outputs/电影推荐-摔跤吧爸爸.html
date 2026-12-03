@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 摔跤吧！爸爸</title>
+<style>
+  :root{
+    --bg:#0a0c0b; --panel:#131715; --panel2:#1a201c; --line:#2a322c;
+    --tx:#f0ece4; --tx2:#b9b3a6; --tx3:#7f7a6e;
+    --acc:#d2a63c; --acc2:#6f8a52; --warn:#d9764f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--tx);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; padding:40px 20px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--tx3);text-transform:uppercase;margin-bottom:10px}
+  h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px}
+  .en{font-size:15px;color:var(--tx3);font-style:italic;margin-bottom:18px}
+  .meta{font-size:13px;color:var(--tx2);display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:24px}
+  .meta span{white-space:nowrap}
+  .scores{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .score{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:12px 16px;min-width:112px;
+  }
+  .score b{display:block;font-size:22px;color:var(--acc);line-height:1.2}
+  .score small{color:var(--tx3);font-size:11.5px}
+  .note{font-size:12.5px;color:var(--tx3);margin-bottom:28px;line-height:1.7}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;margin-bottom:18px}
+  h2{
+    font-size:15px;color:var(--acc);letter-spacing:.06em;margin-bottom:12px;
+    display:flex;align-items:center;gap:9px;
+  }
+  h2::before{content:"";width:3px;height:15px;background:var(--acc);border-radius:2px}
+  p{color:var(--tx2);font-size:14.6px;margin-bottom:11px}
+  p:last-child{margin-bottom:0}
+  strong{color:var(--tx);font-weight:600}
+  ul{list-style:none;color:var(--tx2);font-size:14.6px}
+  li{padding-left:16px;position:relative;margin-bottom:11px}
+  li:last-child{margin-bottom:0}
+  li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--acc2)}
+  .quote{
+    border-left:2px solid var(--acc2);padding:4px 0 4px 16px;margin:16px 0 0;
+    color:var(--tx);font-size:15px;font-style:italic;
+  }
+  .quote em{display:block;font-style:normal;color:var(--tx3);font-size:12.5px;margin-top:7px}
+  .ver{background:var(--panel2);border:1px dashed var(--line);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:13.5px;color:var(--tx2)}
+  .ask{
+    background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--warn);
+    border-radius:10px;padding:16px 18px;margin-top:16px;font-size:14.2px;color:var(--tx);
+  }
+  .ask small{display:block;color:var(--tx3);font-size:12.5px;margin-bottom:6px;letter-spacing:.08em}
+  .ask p{color:var(--tx);margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  th{background:var(--panel2);color:var(--acc);font-weight:600;font-size:12.5px}
+  td{color:var(--tx2)}
+  td:first-child{color:var(--tx);white-space:nowrap}
+  .redline{background:rgba(217,118,79,.07);border:1px dashed var(--warn);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+  .redline h2{color:var(--warn)}
+  .redline h2::before{background:var(--warn)}
+  .redline ul li::before{background:var(--warn)}
+  .foot{font-size:12.5px;color:var(--tx3);text-align:center;padding:14px 0 4px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">每日经典电影推荐 · 第 55 期</div>
+  <h1>摔跤吧！爸爸</h1>
+  <div class="en"><span>Dangal (2016)</span>&nbsp;·&nbsp; 尼特什·提瓦瑞 导演 &nbsp;·&nbsp; 阿米尔·汗 制片／主演 &nbsp;·&nbsp; 法缇玛·萨那·纱卡 / 桑亚·玛荷塔 / 扎伊拉·瓦西姆 / 阿帕尔夏克提·库拉那 &nbsp;·&nbsp; 阿米尔·汗制片公司 · UTV · 华特迪士尼 &nbsp;·&nbsp; 真实人物：马哈维亚·辛格·珀尕一家</div>
+  <div class="meta">
+    <span>印度</span><span>剧情 / 家庭 / 传记 / 运动</span><span>161 分钟（印度）／140 分钟（中国大陆）</span><span>彩色 · 印地语／英语</span>
+    <span>2016-12-23 印度公映</span><span>2017-05-05 中国大陆公映</span><span>全球约 3.04 亿美元</span><span>中国内地 12.99 亿人民币</span>
+  </div>
+
+  <div class="scores">
+    <div class="score"><b>9.0</b><small>豆瓣 · 约 177.8 万人</small></div>
+    <div class="score"><b>8.3</b><small>IMDb · 约 25.1 万票（压线）</small></div>
+    <div class="score"><b>89%</b><small>RT 专业 · 仅 18 评</small></div>
+    <div class="score"><b>93%</b><small>RT 爆米花 · 2,500+ 评分</small></div>
+    <div class="score"><b>4 项</b><small>第 62 届 Filmfare · 含最佳影片</small></div>
+    <div class="score"><b>最佳亚洲影片</b><small>第 7 届 AACTA</small></div>
+  </div>
+  <div class="note">
+    <strong>口径说明（均经本次现查）：</strong>豆瓣 <strong>9.0／约 1,777,630 人</strong>（本次接口直查）；IMDb <strong>8.3／约 25.1 万票</strong>（站内另示未加权均值同为 8.3）；烂番茄专业度 <strong>89%（仅 18 篇影评）</strong>、爆米花 <strong>93%（2,500+ 评分）</strong>（RT 收录条目名为 Dangal Yuddham，即该片的泰卢固语配音版标题，片长与主创一致）；Metacritic 本次<strong>未取到汇总分</strong>（该片在 MC 收录极薄），此处只登记“未取到”，不猜数字。票房：全球 <strong>US$303,723,636</strong>（截至 2024-05-09），中国内地 <strong>12.99 亿人民币</strong>（2017 年进口片票房第三，为当时印度电影在华最高）。<strong>各量各的，别把其中任何一个当权威。</strong><br>
+    <strong>选片线（本期的一笔实账）：</strong>豆瓣 <strong>9.0 过线且富余</strong>；IMDb <strong>8.3 恰好压在 8.3 线上，一分不富余</strong>。前 54 期里有四次撞过“压线”的形状（第 42 期两边落差／第 44、49 期反类型片结构性吃亏／第 47 期第三种写法／第 54 期“这条线是时间的函数”）——<strong>本期都不适用，也不复用</strong>。本期用<strong>第五种：这条 8.3 是“票仓结构”的函数</strong>。IMDb 站内给出的分国别票数：<strong>印度 30.4%（约 7.6 万）· 美国 23.5%（约 5.9 万）· 土耳其 24.7%（约 6.2 万）· 英国 11.3%（约 2.8 万）· 孟加拉 3.5%（约 8.9 千）</strong>。一部印度片在 IMDb 上天然带着本土票仓，<strong>8.3 不是“全球一致”，是几个市场加权之后的一个平均值</strong>。把票仓拆开看，比争“8.3 到底算不算过线”有意义。<strong>连续第 14 期不重摆“大众 vs 专业”评分框架</strong>；<strong>“结局已知”六格立满，连续第 8 期不用、也不硬立第七种</strong>（这部片的悬念根本不在结局，在比分怎么一分一分走，下面另说）。<br>
+    <strong>节奏与线路：</strong>上期 <strong>98 分钟 · 2000 · 彩色爱情 · 柔而慢 · 零事件 · 零暴力</strong>；本期 <strong>161 分钟（大陆版 140）· 2016 · 彩色体育传记 · 快而热 · 高事件密度 · 有身体对抗</strong>——<strong>片长加 63 分钟、年代前推 16 年、爱情→体育、克制→释放、双人并肩→父女对练、零事件→高强度训练与比赛</strong>，六项掉头。第 54 期台账写“第 55 期宜换密度或换类型（勿连用慢片／文艺／低事件），可回中长档（120–150）或换喜剧／类型片”：<strong>换类型、换密度、换气质三条全兑现</strong>；<strong>唯一没兑现的是“落在 120–150”</strong>——161 分钟超出中长档 11 分钟，理由写在下面第三张卡片里（它长，不是体量问题，是训练量问题）。逐条核过并避开：<strong>华语线／王家卫线／2000 年线／香港线／爱情文艺线</strong>（54 期刚用，须隔 ≥10 期）、1991／戴米（53）、2014／韦斯·安德森／德国（52）、1999／沃卓斯基（45）、1960／希区柯克（50）、1966／莱昂内／西部（48）、韩国／奉俊昊（47）、1940／卓别林（46）、1962／里恩（44）、日本线（34／40）、二战犹太题材（已 2 次）、诺兰／斯皮尔伯格／泽米吉斯／昆汀导演线、动画线（12 月中）、歌舞片线、默片、奇幻史诗。<strong>印度线第 2 次</strong>（第 14 期《三傻大闹宝莱坞》，隔 41 期）；<strong>2016 年线第 2 次</strong>（第 33 期《疯狂动物城》，隔 22 期）；<strong>体育片线首次开线</strong>；<strong>搏击俱乐部与肖申克仍按台账留收尾。</strong><br>
+    <strong>台账偏离说明：</strong>本期为<strong>池外新增</strong>（候选池无此片、无此年代与类型组合），池内条目一部未动，<strong>连续第 8 期池外</strong>（48–55）。
+  </div>
+
+  <div class="redline">
+    <h2>剧透红线（不建在「结局」上，建在「比分」上）</h2>
+    <p>先想一个问题：<strong>一部体育片，如果它的结局在你买票之前就已经是公开的历史了，它还能被剧透什么？</strong>答案是——<strong>比分</strong>。这部片是真人真事改编，所以“她们后来怎么样了”在网上随手就能查到；但它真正的乐趣，是<strong>这一分是怎么拿到的、那一秒为什么翻过来</strong>。而这些，全都写在那几个数字里。<strong>所以本期红线不围着结尾转，围着每一场的比分与技术动作转。</strong></p>
+    <p><strong>显式切割：</strong>第 54 期《花样年华》的红线是<strong>“防关系状态被提前定论”</strong>（防的是<strong>定义</strong>）；本期是<strong>“防每一场的比分与胜负过程”</strong>（防的是<strong>数字</strong>）。与第 21 期《用心棒》“防过程”再切一刀：那次防的是<strong>他每一步怎么下套</strong>（骗术的步骤，智力过程）；这次防的是<strong>每一场怎么赢下来</strong>（对抗的分数，身体过程）。与第 43 期“防倒计时”、第 45 期“防设定揭晓次序”、第 51 期“防情绪提前到达”、第 52 期“防画框被单独摘出来”、第 53 期“防最后几分钟去向”逐一切割。<strong>“结局已知”六种形状已立满，本期不硬立第七种。</strong></p>
+    <ul>
+      <li><strong>第一雷（新增第三十七类剧透源：以「决赛高光／最后 30 秒／名场面」姿态出现的短视频与赛事集锦）：</strong>这类视频的标题通常直接把比分、动作名和胜负写进去，时长往往只有几十秒——<strong>正好是这部片最贵的那几十秒</strong>。与第 21 期“原片与翻拍逐镜对比视频”切割：那次要走过全片才能对比，这次只剪一场的最后几十秒；与第 32 期“营销史／防剧透趣闻”切割：那次防的是<strong>幕后故事</strong>，这次防的是<strong>成片里的那口气</strong>。按第 47 期首写、第 48 期固化的纪律：<strong>本卡片只登记这类视频的写法，不转述任何一条标题，也不写任何一场的比分。</strong></li>
+      <li><strong>第二雷（原型人物的生涯词条，第 29 类“现实结局文本”的复发）：</strong>搜演员之前，很容易先搜到原型本人。而运动员的词条是一张<strong>奖牌履历表</strong>：哪一年、哪项赛事、什么级别、拿了什么牌、决赛对手是谁、比分多少——<strong>一条不缺</strong>。与第 20 期《窃听风暴》“防最后一句”、第 47 期《杀人回忆》“防案件告破新闻”切割：那次防的是<strong>“谁干的”</strong>，这次防的是<strong>“她赢没赢、赢了几分”</strong>；与第 53 期“角色百科／系列时间线导览”切割：那次是<strong>虚构作品的目录</strong>，这次是<strong>真人的成绩单</strong>。<strong>想知道她们后来怎样，等片尾字幕滚完再查。</strong></li>
+      <li><strong>第三雷：“根据真实事件改编”这句话本身就是一个剧透入口。</strong>它提前告诉你：<strong>结果一定是真的</strong>。这不是坏事——它让你能安心看过程，不用替角色的命运捏一把汗；但它也顺手拿走了“万一失败”的那份紧张。<strong>所以：知道它是真事就够了，别去查“真事到底怎么发生的”。</strong>这是本系列第一次把<strong>宣传语本身</strong>列为剧透源（与第 33 类“同构推荐卡片”切割：那次防的是<strong>别人替你写好的推荐</strong>，这次防的是<strong>片方自己给的定心丸</strong>）。</li>
+      <li><strong>第四雷（检索词雷第 30 次，新形状＝片名语法上不完整）：</strong>“摔跤吧”是一个祈使句，后面必须跟一个对象——所以搜索引擎<strong>一定会替你补完</strong>，而且补的全是雷：“摔跤吧爸爸 原型”“真实故事”“结局”“最后一场比赛”“决赛对手”。与第 22 期译名雷、第 47 期“片名被现实新闻征用”、第 48 期“一名六译”、第 49 期“同名音乐剧”、第 53 期“角色名成 IP 入口”、第 54 期“片名是通用成语”逐一切割：那几次是<strong>名字太多</strong>或<strong>名字太普通</strong>，这次是<strong>名字缺一个宾语，缺的那一格全是答案</strong>。认准 <strong>2016、阿米尔·汗、尼特什·提瓦瑞、161 分钟（印度）／140 分钟（大陆）</strong>。</li>
+    </ul>
+    <p><strong>剧情梗概（安全区，只到官方公开前提）：</strong>印度北部，哈里亚纳邦的一个村子。马哈维亚·辛格·珀尕曾经是全国摔跤冠军，因为生活所迫早早退役，一辈子最大的遗憾是<strong>没替国家拿过一块金牌</strong>。他把这个遗憾押在还没出生的儿子身上——妻子一连生了四个，全是女儿。<strong>然后有一天，两个大女儿把邻村两个男孩揍了一顿，揍得很难看。</strong>他从这件事里看见了别的东西。他跟妻子谈了一个条件：<strong>给我一年。按摔跤手的方式训练她们。一年之后，如果她们还是不喜欢，我就收手。</strong>于是这个家里开始出现村里人看不懂的事：天没亮就起床跑步，把院子的泥地翻松，剪掉头发，换上短裤。学校不许，亲戚来劝，全村当笑话看。<strong>到这儿为止，他只有一个身份：一个把自己没拿到的东西，交到两个女儿手上的父亲。</strong></p>
+    <div class="ver">我们停在这里。她们后来打没打比赛、打到哪一场、每一场的比分、最后一场的最后一秒——<strong>一个字不写，也不给任何暗示</strong>。片尾字幕滚完之前，请什么都别搜；尤其别看“决赛”“最后 30 秒”“名场面”这类短视频，也别去查原型人物的奖牌履历。<strong>这部片最省事的一次剧透，是花三十秒看完一场打了六分钟的戏。</strong></div>
+  </div>
+
+  <div class="card">
+    <h2>剧情梗概 · 亮点所在</h2>
+    <ul>
+      <li><strong>它把“训练”拍成了叙事本身。</strong>大多数体育片用一行字幕跳过训练（“三年后”）。这部片几乎不用——它用身体的变化交代时间：胳膊变粗、跑得比堂兄快、泥地干了又湿、头发短了又长。<strong>训练的重复不是过场，是这部片唯一的时间刻度。</strong>你不需要被告知“过了多久”，你看得见。</li>
+      <li><strong>阿米尔·汗的身体，是三个角色。</strong>他 1965 年生，拍这部片时 50 岁出头。中文报道口径：先拍完 19 岁的青年戏，再增重约 <strong>28 公斤</strong>（到约 <strong>97 公斤</strong>）拍 55 岁的发福状态，然后用<strong>五个月</strong>减掉约 25 公斤、练出八块腹肌，回头拍 29 岁的巅峰期；体脂从 <strong>37%</strong> 降到 <strong>9.8%</strong>。他拒绝用硅胶和特效化妆，理由是“我自己感受不到肥胖”。<strong>这个顺序是故意的：先胖后瘦，才有动力瘦回去。</strong>（诚实一句：50 岁演 19 岁，是这部片最容易被挑刺的地方，银幕上看得出来。）</li>
+      <li><strong>30 秒的镜头，9 个月的身体。</strong>导演尼特什·提瓦瑞说过，桑亚·玛荷塔（演妹妹巴比塔）在成片里的摔跤镜头<strong>大约 30 秒到 1 分钟</strong>；她和法缇玛·萨那·纱卡（演姐姐吉塔）一起，在国家队教练指导下练了<strong>将近 9 个月、每周 6 天</strong>。桑亚的原话（中文转述）：早上醒来先想“为什么还要起来”，疼到想死是那几个月身体的常态。<strong>这就是它和“换脸体育片”的区别：你看到的那 30 秒，是 9 个月换来的。</strong></li>
+      <li><strong>摔跤是实拍的，身体是真的碰在一起的。</strong>没有用大量替身和快剪来伪造对抗。片中那些锁抱、翻转、压制的动作，是演员自己做的。<strong>这也是它为什么“燃”得可信：你看到的疼，是演员真的被摔在垫子上。</strong></li>
+      <li><strong>整部片是一个“旁观者”的回忆。</strong>叙述者是马哈维亚的侄子奥姆卡尔（阿帕尔夏克提·库拉那饰）——一个被拉来当陪练、从头到尾没赢过一场的男孩。<strong>这个视角很聪明：他不站在父亲那边，也不站在女儿那边，他站在“看着这一切发生”的位置上。</strong>所以片子的笑点、心软和不服气，都是从一张“外人”的嘴里出来的。</li>
+      <li><strong>它不回避父亲有多硬。</strong>剪头发那场戏是全片最疼的一场——不是身体疼，是别的那种疼。<strong>片子没有替这个决定找台阶</strong>：女儿的表情、母亲的沉默、村里人的眼神，全拍下来了。<strong>这是它比一般励志片诚实的地方：它先让你不舒服，再让你理解。</strong></li>
+      <li><strong>它拿的奖，一半给了一个人，一半给了一件事。</strong>2017 年第 62 届印度电影观众奖（Filmfare）：<strong>最佳影片、最佳导演（尼特什·提瓦瑞）、最佳男演员（阿米尔·汗）、最佳动作（Shyam Kaushal）</strong>；第 7 届澳大利亚电影与电视艺术学院奖（AACTA）<strong>最佳亚洲影片</strong>。全球票房约 <strong>3.04 亿美元</strong>，曾是印度电影全球票房最高；中国内地 <strong>12.99 亿人民币</strong>。<strong>四个奖里有一个是“最佳动作”——这在一部“父女剧情片”里很少见，等于承认：这部片的动作设计是它叙事的一部分，不是配菜。</strong></li>
+    </ul>
+
+    <div class="quote">「她在电影里的摔跤镜头大约是 30 秒到 1 分钟，但她却要接受将近 9 个月的训练。」<em>——尼特什·提瓦瑞（中文转述，本次现查）。这句话就是下面第三张卡片的全部论点：这部片拍的，是被压缩过的时间。</em></div>
+  </div>
+
+  <div class="card">
+    <h2>为什么值得一看 · 梦想的产权</h2>
+    <p>先想一个问题：<strong>如果你的父亲把他一生没拿到的东西交到你手上，说“这是你的梦想”——你该怎么回答？</strong></p>
+    <p>这部片最容易被当成一部“励志片”：穷地方、严父、两个女孩、汗水、金牌、国歌。这些它都有。但如果只看到这一层，你会错过它真正在讲的东西：<strong>一个梦想如何被过户。</strong></p>
+    <p>三条线同时走。<strong>第一条，父亲的金牌：</strong>他没能替国家拿到，于是把它写进女儿的人生。这不是“支持”，是“指定”。<strong>第二条，女儿的身体：</strong>剪头发、穿短裤、练出肌肉——这些在村里不是“训练”，是“不像女孩”的证据；父亲要她们赢的，不只是比赛，是一整套关于“女孩能做什么”的定义。<strong>第三条，村庄的眼光：</strong>从一开始的嘲笑，到后来的围观，到最后的欢呼——<strong>同一群人、同一件事，只是结果变了</strong>。这部片最冷的一笔在这里：它没把村民写成坏人，它把他们写成“跟着结果走的人”。</p>
+    <p>所以它同时是两件事：<strong>一个女孩挣脱命运的故事，和一个父亲执行自己计划的故事。而这两件事，共用同一具身体。</strong>这就是“产权”的问题：这份梦想，是谁的？父亲会说“是她们的，我只是帮她们发现”；女儿在某个时刻会问“这到底是我要的，还是你要的”。<strong>片子没有替任何一方给答案——它让这个追问一直响到最后。</strong></p>
+    <table>
+      <tr><th>这一层</th><th>第 54 期《花样年华》(2000)</th><th>第 55 期《摔跤吧！爸爸》(2016)</th></tr>
+      <tr><td>片长 / 年代</td><td>98 分钟 · 2000</td><td>161 分钟（大陆版 140）· 2016</td></tr>
+      <tr><td>核心动作</td><td>排练（把话咽回去）</td><td>训练（把话喊出来）</td></tr>
+      <tr><td>张力在哪</td><td>两个人并肩，隔半步</td><td>父亲与女儿面对面，隔一根绳子</td></tr>
+      <tr><td>悬着的东西</td><td>这算不算发生过</td><td>这到底是谁的梦想</td></tr>
+      <tr><td>观众被要求做的</td><td>看（辨认她今天穿了什么）</td><td>数（数她今天多做了一组没有）</td></tr>
+    </table>
+    <p><strong>与第 54 期显式切割：</strong>那次换的是<strong>动作的时态</strong>（已发生→可能会发生）；这次换的是<strong>欲望的归属</strong>（不敢要→替别人要）。一个把欲望压到零，一个把欲望灌满——<strong>同一块“想要”，一个是缺口，一个是溢出。</strong><strong>与第 51 期《绿里奇迹》再切一刀：</strong>那次写过“这部片的长不是体量，是论点”；本期 161 分钟的长<strong>不是论点，是训练量</strong>——它长，是因为一个人真的要在泥地里被摔很多年。两次“长”不同源，别混。</p>
+    <p>所以最后落回来的东西很朴素：<strong>“梦想的产权”这个词可以搬出电影院用</strong>。我们身边有太多“我为你好”的版本：父母选的专业、领导定的方向、伴侣规划的生活。<strong>这部片给的不是答案，是一个可以把问题问清楚的姿势</strong>——在接受一份“为你好”之前，先问一句：<strong>这份好，是谁的好？</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>被压缩的时间 · 9 个月换 30 秒</h2>
+    <p>先摆两个数字：<strong>9 个月</strong>的训练，换来成片里<strong>30 秒到 1 分钟</strong>的摔跤镜头；<strong>十多年</strong>的故事，压进<strong>161 分钟</strong>。这部片的剪辑伦理是<strong>“压缩”</strong>：它把大量时间折叠进蒙太奇——跑步的清晨叠着跑步的清晨，泥地干了又湿，头发短了又长。<strong>观众感觉不到“过了三年”，但你知道过了三年，因为你看见她们的胳膊变粗了。</strong></p>
+    <p><strong>对照第 54 期，正好反过来。</strong>那部片是<strong>“拉伸”</strong>：98 分钟里几乎没有事件，把一小时的事拉成一整晚。这一部是<strong>“压缩”</strong>：把 9 个月压成 30 秒，把十几年压成两个多小时。<strong>同一块时间，两种相反的剪辑伦理</strong>——这是本系列第一次把“时间怎么被处理”当作两部片之间唯一的连接点，而不是题材、不是国别、不是导演。</p>
+    <p><strong>为什么“压缩”在这部片里是必要的？</strong>因为训练的重复本身没有戏剧性：第一次跑步是情节，第一百次跑步是噪音。它必须把一百次压成一次，才能让你看见<strong>“变化”</strong>而不是<strong>“重复”</strong>。而第 54 期必须把一次压成一百次，才能让你看见<strong>“重复”就是“变化”</strong>。<strong>两个导演在同一个问题上给出了相反的答案，而两个答案都对。</strong></p>
+    <p><strong>这也解释了它为什么不靠配乐“燃”。</strong>很多体育片的燃，是慢镜头＋音乐＋观众呐喊堆出来的；这部片的燃，靠的是<strong>“你之前看过她跑不动”</strong>。你之所以在比赛那几场坐直，是因为你在前面一百多分钟里，替她数过每一组、看过每一次摔倒又爬起来。<strong>这叫“预付的紧张”：情绪不是当场借的，是提前一百分钟存进去的。</strong>这也是为什么 161 分钟不能随便砍——<strong>砍掉的每一分钟“有点长”的训练，都是从最后那场戏里预支的利息。</strong></p>
+    <p><strong>与第 52 期“三个年代三种画幅”切割：</strong>那次是用<strong>画框的形状</strong>标记时间，这次是用<strong>身体的变化</strong>标记时间；<strong>与第 45 期“信息密度全系列最高”切割：</strong>那次是<strong>单位时间塞进多少信息</strong>，这次是<strong>单位镜头背后压了多少时间</strong>——一个量的是“多”，一个量的是“久”。</p>
+  </div>
+
+  <div class="card">
+    <h2>不圆场的三笔账 · 批评、榜单与版本</h2>
+    <p><strong>其一，把批评摆上来，并排放置、不裁决。</strong>最集中的三条：<strong>“父亲把自己的梦想强加给女儿”</strong>——女性意识的觉醒不是建立在自我选择上，是建立在父亲的意志上；剪头发那场戏被反复引用：一个女孩的身体，由父亲决定成什么样子。<strong>“它是用女权包装的父权”</strong>——片子让父亲成为拯救者、女儿成为被拯救者，最后还让女儿感谢他。<strong>“它把结构性问题拍成了个人奋斗”</strong>——真正压着她们的是贫困、种姓与性别制度，片子把它简化成“一个坏村庄 vs 一个好父亲”。另一边的读法也摆着：在哈里亚纳，一个十几岁女孩的默认剧本是童婚、生育、家务，父亲给的不是“唯一的正确答案”，是“另一个选项”，而片中的“一年之约”是真实存在的对白、不是事后辩护；而且<strong>这部片没有把父亲拍成好人</strong>——他暴躁、独断、不会道歉，片子全拍出来了，它不要求你原谅他。<strong>我的表态：这三条批评都站得住，我不打算替片子辩护。但我要指出一件事——这部片最好的地方，恰恰是它没有“解决”这个争议。</strong>它让父亲拿到了他想要的那个结果，却没有让父亲赢下“这是对的”这个判断；女儿在片中有明确的反弹，那段反弹没有被剪掉。<strong>一部愿意把“恩人”拍得可疑的励志片，比一部把恩人拍得完美的励志片，高一个段位。</strong>与第 51 期“把温柔切成催泪片段”、第 52 期“把历史轻化成粉色童话”、第 53 期“谁有资格被拍成怪物”、第 54 期“美有没有替人卸责”逐一切割：那四次争的是<strong>情绪分寸／历史分寸／他者形象／美学责任</strong>，这次争的是<strong>“励志”有没有替父权卸责</strong>。<strong>本期不新立表态法编号。</strong></p>
+    <p><strong>其二，一张只登记、不圆场的清单：</strong>豆瓣 9.0（约 177.8 万）· IMDb 8.3（约 25.1 万票）· RT 专业 89%（<strong>仅 18 评</strong>）／爆米花 93%（2,500+）· Metacritic 本次未取到汇总分 · 第 62 届 Filmfare 最佳影片／最佳导演／最佳男演员／最佳动作 · 第 7 届 AACTA 最佳亚洲影片 · 全球约 3.04 亿美元 · 中国内地 12.99 亿人民币 · 161 分钟（印度）／140 分钟（中国大陆）· 2016-12-23 印度／2017-05-05 中国大陆。<strong>RT 只有 18 篇影评——这个样本薄到不能当结论</strong>，93% 的爆米花反而更有参考价值；这是本系列第一次把“样本量太小”写在评分旁边，而不是替它圆场。<br>
+    <strong>缺的那一格：它从未进入奥斯卡的赛道。</strong>印度第 89 届（2017）奥斯卡最佳外语片的官方选送，是泰米尔语片《Visaranai》（《审判》），不是它；而《Visaranai》也没进那年的 9 部短名单。<strong>一个在本土、中国、全球市场都赢的片，在“被国家代表”这一步没有份。</strong>与第 54 期“满贯与缺角”显式切割：那次是<strong>“颁奖礼 vs 影史调查”两套制度量艺术</strong>；这次是<strong>“市场与观众” vs “一个国家一年一个的选送名额”</strong>——它争的不是好不好，是<strong>“谁有资格代表这个国家”</strong>。</p>
+    <p><strong>其三，版本提醒：第 31 次判定＝<u>有陷阱</u>。</strong>两条线要分清：<strong>① 161 分钟</strong>，印度原版，2016-12-23 上映；<strong>② 140 分钟</strong>，中国大陆公映版（2017-05-05），由<strong>阿米尔·汗亲自主持重剪</strong>，删去约 20 分钟，中文报道口径是“主要是慢镜头与印地语俚语段落”，媒体称“米叔剪辑版”。<strong>这不是“删减丑闻”，是“为另一个市场做的减法”——改的人就是主演兼制片人。</strong>建议：<strong>两个都合法。</strong>140 分钟版节奏更快，是大多数中国观众第一次看的那一版，评价极高；161 分钟版多出来的二十分钟，多是“停顿”——泥地里的喘息、剪头发前的沉默，<strong>而这部片的情绪恰恰建立在停顿上</strong>。愿意多陪他们喘二十分钟，看 161；怕太长，140 不会让你少看懂什么。<strong>与第 54 期“哪一版才算看过”切割：</strong>那次是修复／加长，变的是<strong>颜色和画框</strong>；这次是<strong>减法</strong>，变的是<strong>节奏</strong>。<strong>与第 44 期“最长版≠导演定本”切割：</strong>那次是导演本人定剪，这次是主演替另一个市场剪。累计口径：删减／改判 10 · 无陷阱 26 · 更长≠更好 1 · 有陷阱 1 · <strong>为市场重剪 1</strong>（本期新开一格）。</p>
+  </div>
+
+  <div class="ask">
+    <small>观前留一个问题给你</small>
+    <p><strong>第一层：</strong>先别急着感动。请想一步：<strong>如果一个人替你把路铺好了，而那条路确实通向你从没想过的远方——这算“被安排”，还是“被成全”？</strong>区别只在一点：他问过你吗？</p>
+    <p><strong>第二层：</strong>看的时候数一件事：<strong>父亲在片中有几次没有征求女儿意见就做了决定？每一次之后，女儿的反应是什么？</strong>如果她每次都接受，这部片讲的是驯服；如果她有反抗，它讲的是谈判。<strong>这一层没有标准答案，但你数出来的结果，会决定你怎么看后来的比赛。</strong></p>
+    <p><strong>第三层：</strong>把第 54 期和本期并排放——一个把欲望压到零（什么都不敢要），一个把欲望灌满（替别人要）。<strong>两件事都做完之后，再问自己：一个人有没有权利，替另一个人决定“这是你的梦想”？</strong>如果答案是没有，那这部片为什么还能让你哭？<strong>当这两个答案同时成立的时候，你就摸到这部片真正的位置了。</strong><br><strong>唯一要替自己守住的，是别看“决赛”“最后 30 秒”“名场面”这类短视频，也别去查原型人物的奖牌履历。</strong>片尾字幕滚完再查——那时候它们是有趣的背景，而不是提前替你结算的比分。</p>
+  </div>
+
+  <div class="foot">
+    每日经典电影推荐 · 第 55 期 · 2026-12-03<br>
+    评分与事实均为本次现查，随快照浮动；卡片严格遵守不剧透口径，红线内所列内容一律未展开，全片台词与曲名均未引用。<br>
+    161 分钟（印度）／140 分钟（中国大陆）· 彩色 · 印地语／英语；<strong>观看门槛提示（第 6 次）</strong>：它是体育片，有身体对抗、泥土、汗水和大量训练蒙太奇；没有血腥、没有惊吓，但情绪浓度很高，容易哭。建议留一个完整的晚上，别倍速——<strong>它的“燃”是靠前面那些你觉得“有点长”的训练攒出来的。</strong>
+  </div>
+
+</div>
+</body>
+</html>
