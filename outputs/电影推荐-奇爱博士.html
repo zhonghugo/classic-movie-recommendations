@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 奇爱博士</title>
+<style>
+  :root{
+    --bg:#0a0c0b; --panel:#131715; --panel2:#1a201c; --line:#2a322c;
+    --tx:#f0ece4; --tx2:#b9b3a6; --tx3:#7f7a6e;
+    --acc:#d2a63c; --acc2:#6f8a52; --warn:#d9764f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--tx);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; padding:40px 20px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--tx3);text-transform:uppercase;margin-bottom:10px}
+  h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px}
+  .en{font-size:15px;color:var(--tx3);font-style:italic;margin-bottom:18px}
+  .meta{font-size:13px;color:var(--tx2);display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:24px}
+  .meta span{white-space:nowrap}
+  .scores{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .score{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:12px 16px;min-width:112px;
+  }
+  .score b{display:block;font-size:22px;color:var(--acc);line-height:1.2}
+  .score small{color:var(--tx3);font-size:11.5px}
+  .note{font-size:12.5px;color:var(--tx3);margin-bottom:28px;line-height:1.7}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;margin-bottom:18px}
+  h2{
+    font-size:15px;color:var(--acc);letter-spacing:.06em;margin-bottom:12px;
+    display:flex;align-items:center;gap:9px;
+  }
+  h2::before{content:"";width:3px;height:15px;background:var(--acc);border-radius:2px}
+  p{color:var(--tx2);font-size:14.6px;margin-bottom:11px}
+  p:last-child{margin-bottom:0}
+  strong{color:var(--tx);font-weight:600}
+  ul{list-style:none;color:var(--tx2);font-size:14.6px}
+  li{padding-left:16px;position:relative;margin-bottom:11px}
+  li:last-child{margin-bottom:0}
+  li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--acc2)}
+  .quote{
+    border-left:2px solid var(--acc2);padding:4px 0 4px 16px;margin:16px 0 0;
+    color:var(--tx);font-size:15px;font-style:italic;
+  }
+  .quote em{display:block;font-style:normal;color:var(--tx3);font-size:12.5px;margin-top:7px}
+  .ver{background:var(--panel2);border:1px dashed var(--line);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:13.5px;color:var(--tx2)}
+  .ask{
+    background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--warn);
+    border-radius:10px;padding:16px 18px;margin-top:16px;font-size:14.2px;color:var(--tx);
+  }
+  .ask small{display:block;color:var(--tx3);font-size:12.5px;margin-bottom:6px;letter-spacing:.08em}
+  .ask p{color:var(--tx);margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  th{background:var(--panel2);color:var(--acc);font-weight:600;font-size:12.5px}
+  td{color:var(--tx2)}
+  td:first-child{color:var(--tx);white-space:nowrap}
+  .redline{background:rgba(217,118,79,.07);border:1px dashed var(--warn);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+  .redline h2{color:var(--warn)}
+  .redline h2::before{background:var(--warn)}
+  .redline ul li::before{background:var(--warn)}
+  .foot{font-size:12.5px;color:var(--tx3);text-align:center;padding:14px 0 4px;line-height:1.8}
+  .foot a{color:var(--acc2);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">每日经典电影推荐 · 第 56 期</div>
+  <h1>奇爱博士</h1>
+  <div class="en"><span>Dr. Strangelove (1964)</span>&nbsp;·&nbsp; 全名 Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb &nbsp;·&nbsp; 斯坦利·库布里克 导演／编剧／制片 &nbsp;·&nbsp; 编剧 特里·索泽恩 / 彼得·乔治 &nbsp;·&nbsp; 彼得·塞勒斯（一人分饰三角） / 乔治·C·斯科特 / 斯特林·海登 / 基南·怀恩 / 斯利姆·佩金斯 / 彼得·布尔 / 詹姆斯·厄尔·琼斯 &nbsp;·&nbsp; 改编自彼得·乔治 1958 年小说《红色警戒》 &nbsp;·&nbsp; 哥伦比亚出品</div>
+  <div class="meta">
+    <span>美国 / 英国合拍</span><span>黑色喜剧 / 政治讽刺 / 战争</span><span>95 分钟（通行值）</span><span>黑白</span>
+    <span>1964-01-29 美国公映</span><span>1965-05-06 中国香港公映</span><span>成本约 180 万美元</span><span>全球约 916–950 万美元</span>
+  </div>
+
+  <div class="scores">
+    <div class="score"><b>8.8</b><small>豆瓣 · 取低值，恰好压线</small></div>
+    <div class="score"><b>8.3</b><small>IMDb · 取低值，恰好压线</small></div>
+    <div class="score"><b>98%</b><small>RT 专业 · 各源 98–99%</small></div>
+    <div class="score"><b>96</b><small>MC · 老片回溯分 96–97</small></div>
+    <div class="score"><b>4 提 0 中</b><small>第 37 届奥斯卡 · 全为硬项</small></div>
+    <div class="score"><b>首批 25 部</b><small>1989 美国国家影片登记表</small></div>
+  </div>
+  <div class="note">
+    <strong>口径说明（均经本次现查）：</strong>豆瓣各快照在 <strong>8.7／8.8／8.9</strong> 之间浮动，评价人数约 <strong>5.8 万–12.4 万人</strong>（不同站点口径不一），按本系列「取低值」惯例登记 <strong>8.8</strong>；IMDb 加权分 <strong>8.3／约 54–56 万票</strong>（站内另示未加权均值 8.2），部分源记 8.4，取低值 <strong>8.3</strong>；烂番茄专业新鲜度 <strong>98–99%</strong>、观众 <strong>94–95%</strong>；Metacritic <strong>96–97</strong>，属<strong>老片回溯分、样本极小</strong>，按第 37 期口径只登记、不拿来当权威。票房各源 <strong>916.43 万 / 920 万 / 950 万美元</strong>不等（口径含不含重映不清），<strong>并列登记，不挑一个假装权威</strong>。片长各源记 93／95／98／102 分钟，通行值 <strong>95 分钟</strong>（下面「版本」一栏专说）。<br>
+    <strong>选片线（本期只登记，不立新写法）：</strong>豆瓣 <strong>8.8 恰好压在 8.8 线上</strong>、IMDb <strong>8.3 恰好压在 8.3 线上</strong>，两条选片线<strong>都过、都不富余</strong>，按「或」字口径达标，<strong>不写成破例</strong>。前 55 期里「压线」已被写过五种形状（第 42 期落差／第 44、49 期反类型片结构性吃亏／第 47 期第三种写法／第 54 期「这条线是时间的函数」／第 55 期「票仓结构」）——<strong>本期一种都不复用，也不立第六种</strong>：<strong>连续第 15 期不把评分摆成框架</strong>，这里只做客观登记。同样，<strong>「结局已知」六格立满，连续第 9 期不用、也不硬立第七种</strong>。<br>
+    <strong>节奏与线路：</strong>上期 <strong>161 分钟 · 2016 · 印度 · 彩色体育传记 · 快而热 · 高浓度励志</strong>；本期 <strong>95 分钟 · 1964 · 美英 · 黑白黑色喜剧 · 冷 · 零励志</strong>——<strong>片长减 66 分钟、年代回推 52 年、彩色→黑白、体育→政治讽刺、热→冷、一个父亲扛着全片→全片没有一个主角式的英雄</strong>，六项掉头，正好落在上期台账写的「第 56 期宜换气质或回冷／回中短档（勿连用高浓度情绪／励志／体育）」。逐条核过并避开：<strong>印度线／2016 年线／体育片线／阿米尔·汗主演线</strong>（55 期刚用）、华语线／王家卫线／2000 年线／香港线／爱情文艺线（54 期刚用，须隔 ≥10 期，<strong>华语线仍须隔至 12-12 之后</strong>）、1991／戴米（53）、2014／韦斯·安德森／德国（52）、1999／沃卓斯基（45）、1960／希区柯克（50）、1966／莱昂内／西部（48）、韩国／奉俊昊（47）、1940／卓别林（46）、1962／里恩（44）、日本线（34／40）、二战犹太题材（已 2 次）、诺兰／斯皮尔伯格／泽米吉斯／昆汀导演线、动画线（12 月中）、歌舞片线、默片、奇幻史诗。<strong>1964 年线首开 · 冷战题材首开 · 黑色喜剧线首开</strong>；<strong>库布里克导演线第 2 次</strong>（第 18 期《2001 太空漫游》后隔 38 期，已按规矩换年代、换类型：1968 太空科幻 → 1964 冷战讽刺）；<strong>政治讽刺喜剧线第 2 次</strong>（第 46 期《大独裁者》后隔 10 期，下面第三张卡片显式切割）；<strong>搏击俱乐部与肖申克仍按台账留收尾。</strong><br>
+    <strong>台账偏离说明：</strong>本期为<strong>池外新增</strong>（候选池无此片、无此年代与类型组合），池内条目一部未动，<strong>连续第 9 期池外</strong>（48–56）。
+  </div>
+
+  <div class="redline">
+    <h2>剧透红线（不建在「结局」上，建在「收尾影像」上）</h2>
+    <p>先想一个问题：<strong>如果一部电影的最后一场戏，早在你没看过它之前就已经被印在海报、截图、视频封面和无数篇「影史最伟大结尾」清单上——那它还能被剧透什么？</strong>答案是：<strong>那一整组画面</strong>。这部片上映六十年，它的收尾影像被转载的次数，可能比全片被完整看完的次数还多。<strong>所以本期红线不围着「结局是什么」转，围着「别让那组画面先于全片到达」。</strong></p>
+    <p><strong>显式切割：</strong>第 54 期《花样年华》防的是<strong>定义</strong>（关系状态被提前定论），第 53 期防的是<strong>去向</strong>（最后几分钟人去哪了），第 55 期《摔跤吧！爸爸》防的是<strong>数字</strong>（每一场的比分）；本期防的是<strong>一组会动的收尾影像</strong>。与第 46 期「防金句」再切一刀：那次防的是<strong>片中被摘出来的一句话</strong>，这次防的是<strong>连一句话都不需要、光靠画面就成立的段落</strong>；与第 52 期「防画框被摘出来」切割：那次是不动的单帧构图，这次是动起来的一整段；与第 51 期「防情绪提前到达」切割：那次是温柔被剪成催泪片段，这次是笑到最后才凉下来的那口气。<strong>「结局已知」六种形状已立满，本期不硬立第七种。</strong></p>
+    <ul>
+      <li><strong>第一雷（新增第 38 类剧透源＝以「同题材另一部片」姿态出现的对照简介）：</strong>1964 年还有一部讲核误击的《Fail-Safe》（亨利·方达主演），<strong>前提几乎重合、语气完全相反</strong>；库布里克一度想用法律手段阻挠它上映，后来放弃了。麻烦在于：搜本片时很容易先撞上「同年两部片对比」类文章，而那类文章为了说明「两部差在哪」，<strong>通常顺手把两部的走向都写透</strong>。与第 5 类「翻拍／同名作品简介」、第 20 类「单部续集简介」切割：那两次是<strong>同一血缘的衍生品</strong>，这次是<strong>同年、同题材、互相竞争的两部独立作品</strong>。按第 47 期首写、第 48 期固化的纪律：<strong>本卡片只登记这类文章的写法，不转述其中任何一句。</strong></li>
+      <li><strong>第二雷（第 26 类「史料长文」复发，换载体登记、不新增类）：</strong>本片背靠大量真实的冷战史料与核战略文献，于是网上有一整类以「史实考证／战略科普」姿态出现的长文——它们<strong>不叫影评，叫考据</strong>，读起来最安全，却常常把片子的收尾逐场复述一遍。与第 36 期「结局物理学复盘」、第 44 期「人物传记史料长文」、第 46 期「语录摘录」切割：这次的包装是<strong>冷战史与专业术语</strong>。<strong>只登记写法，不转述句子。</strong></li>
+      <li><strong>第三雷（第 28 类「金句」复发，但形状是新的＝片名后半段本身就是一句可被引用的话）：</strong>它的全名极长，副题 <em>How I Learned to Stop Worrying and Love the Bomb</em> 常常被单独摘出来，当成一句名言在海报、书封、歌名、短视频文案里流转；AFI 的百大电影台词榜也收了片中一句（<strong>本卡片不引用</strong>）。与第 46 期《大独裁者》切割：那次是<strong>角色说出来的一句话</strong>，这次是<strong>印在片头的一整行字</strong>。<strong>别去搜那个副题，它本身就是个引子。</strong></li>
+      <li><strong>第四雷（检索词雷第 31 次，新形状＝原著书名撞上一款电子游戏，且超长原名会被搜索引擎截断）：</strong>原著小说《红色警戒》(Red Alert, 1958) 与 1996 年一款著名的同名即时战略游戏撞名，搜「红色警戒」<strong>先出来的不是书也不是片</strong>；港译《密码一一四》又会撞进「密码」这个通用词；而那一长串英文原名被搜索框截断后，剩下的往往正好是<strong>最容易被当成名言摘走的半句</strong>。与第 22 期译名雷、第 47 期「片名被现实新闻征用」、第 48 期「一名六译」、第 54 期「片名是通用成语」、第 55 期「片名缺宾语」逐一切割：那几次是<strong>名字太多或太普通</strong>，这次是<strong>名字太长，长到会被拆开卖</strong>。认准 <strong>1964、库布里克、彼得·塞勒斯、95 分钟、美英合拍、黑白</strong>。</li>
+    </ul>
+    <p><strong>剧情梗概（安全区，只到官方公开前提）：</strong>冷战最紧的年份里，一名空军基地司令<strong>擅自发出了一道核打击命令</strong>；飞机已经升空，通讯按规程被切换成只认一种密码的状态。镜头随后分到三个地方：<strong>一间地下作战室、一间反锁的基地办公室、一架正往东飞的轰炸机</strong>。屋子里的人开始打电话、翻手册、争辩程序，还把对方的大使请了进来；飞机上的人只按收到的指令办事，一步步核对清单。三组人各忙各的，交叉着往前走。<strong>到这儿为止，片子只交代了一件事：一条命令已经发出去了，而发出它的人，不在任何一个能收回它的房间里。</strong></p>
+    <div class="ver">我们停在这里。三组线最后有没有汇合、谁说了算、桌子上的推演落到哪一步、以及那组被转载了六十年的收尾影像到底是什么——<strong>一个字不写，也不给任何暗示</strong>。片尾字幕滚完之前，请别搜「结尾」「最后一场」「名场面」，别去查片尾曲名，也别读同年《Fail-Safe》的剧情简介。<strong>这部片最省事的一次剧透，是三十秒看完一段你本来该用九十五分钟走到那儿的路。</strong></div>
+  </div>
+
+  <div class="card">
+    <h2>剧情梗概 · 亮点所在</h2>
+    <ul>
+      <li><strong>三个房间，一条命令链，没有一个全知视角。</strong>全片靠<strong>三条平行线的交叉剪辑</strong>推进：基地、机舱、作战室。观众同时看得见三处，<strong>而每一处的人只掌握整件事的一小块</strong>。紧张感不是来自谁藏了什么，是来自<strong>信息被流程切成了碎片</strong>——你知道的比任何角色都多，却一样使不上劲。这是它六十年后仍然成立的原因：它拍的不是某个坏人，是<strong>一种没人能看见全貌的结构</strong>。</li>
+      <li><strong>彼得·塞勒斯一人分饰三角，三种权力语气。</strong>一个温吞克制、始终在讲道理的英国联络官；一个不断道歉、只能靠电话沟通的总统；一个坐轮椅、说话慢半拍的顾问。三个岗位、三种口音、三种层级，<strong>靠语气和信息量的差别立住，而不是靠化妆</strong>；三人从头到尾几乎不真正碰面。原计划还有第四个角色（轰炸机机长），因塞勒斯腿部受伤、加上难以拿捏德州口音而放弃，改由斯利姆·佩金斯出演——<strong>「少掉的一角」反而让结构更干净：唯独那个真正在执行的人，不是他演的。</strong></li>
+      <li><strong>它本来要拍成一部严肃惊悚片。</strong>底本是彼得·乔治 1958 年的小说《红色警戒》（初版书名《两个小时的世界末日》，作者当时用笔名发表），一本正经的冷战警示小说。库布里克为这个题材读了好几年核战略文献，越读越觉得<strong>那些以「理性」名义写下的推演本身就带着荒诞</strong>，于是把剧本转向他自己所称的「噩梦喜剧」，并请来美国讽刺作家<strong>特里·索泽恩</strong>注入那股无政府主义的刻薄。<strong>小说作者并不认同这个讽刺态度，最终成片只取了原作的框架。</strong>换句话说：<strong>喜剧不是妥协，是结论。</strong></li>
+      <li><strong>用最写实的外壳，包最荒诞的内核。</strong>尽管是喜剧，作战室的圆形大桌、灯光与图版、B-52 舱内密密麻麻的仪表与操作顺序，都按公开军事资料考据搭出来；那间著名的作战室由美术指导 <strong>Ken Adam</strong> 设计，<strong>真实的五角大楼里并没有这样一间房</strong>——它是被造出来的，后来却被无数影视作品当成「真实」模仿了半个多世纪。<strong>正因为每一颗螺丝都像真的，桌子上的那些对话才格外吓人。</strong></li>
+      <li><strong>它拿的奖，几乎全是「硬项」。</strong>第 37 届奥斯卡 <strong>4 项提名、颗粒无收</strong>：最佳影片、最佳导演、最佳男主角、最佳改编剧本——<strong>一部喜剧把最重的四扇门全敲了一遍</strong>。第 18 届 BAFTA 则 <strong>7 提 3 中</strong>（最佳影片、最佳英国片、最佳黑白艺术指导），另获联合国奖；还拿下美国编剧工会最佳美国喜剧剧本、雨果奖最佳戏剧呈现、纽约影评人协会最佳导演、比利时影评人协会大奖、意大利银缎带最佳外国导演。<strong>1989 年入选美国国家影片登记表「首批 25 部」。</strong></li>
+      <li><strong>榜单上的位置，六十年没掉出去。</strong>AFI 百年百大 <strong>1998 年第 26 → 2007 年第 39</strong>、AFI 百年百大喜剧 <strong>第 3</strong>；《视与听》2022 导演榜约第 46–50、影评人榜约第 196–202（各源不一，只登记）；TSPDT 千部第 65；IMDb 250 第 86；Criterion 收藏编号 821；伊伯特「伟大电影」、TIME 百大、纽约时报千部片单均收录。<strong>老片分数一律注明「回溯性样本」，不拿来和当代大片同尺比。</strong></li>
+      <li><strong>成本与回报，是一次典型的长线口碑。</strong>约 <strong>180 万美元</strong>制作，全球约 <strong>916–950 万美元</strong>（各源口径不一，约 5 倍）。它不属于上映即爆的类型，靠的是一年一年被重新讨论——<strong>一部 95 分钟的黑白喜剧，被写进战略课、政治课和电影课三套讲义里。</strong></li>
+    </ul>
+    <div class="quote">「不是它把现实夸张了，是它没替现实遮掩。」<em>——本卡片对这部片的一句话读法。下面两张卡片，都在解释这句话。</em></div>
+  </div>
+
+  <div class="card">
+    <h2>为什么值得一看 · 它没有发明荒诞，只是没替荒诞遮掩</h2>
+    <p>先想一个问题：<strong>如果一份 1960 年前后的官方战略推演，是用最冷静、最讲逻辑的语气写下来的——那把它原样念出来，算喜剧，还是算纪录片？</strong></p>
+    <p>大多数人把这部片归类为「黑色幽默」，好像笑点是库布里克加进去的调料。但顺序其实是反过来的：<strong>他先读了几年核战略文献，发现那些推演本身已经荒诞到不像编的，才决定不拍成恐怖片。</strong>他做过一个判断——<strong>把这套逻辑拍得越严肃，越像在替它辩护；照实念出来，反而才是唯一的诚实。</strong>于是全片做了一件反直觉的事：<strong>布景写实、程序写实、术语写实，唯独不替任何一句推演找台阶。</strong>笑声不是配乐，是<strong>照实念出来的回声</strong>。</p>
+    <p>所以它最锋利的地方，不是「这些人多可笑」，而是<strong>「这些人没一个在胡闹」</strong>。下命令的人自认在保家卫国，执行命令的人只按手册逐项核对，屋子里的人每一句都在讲程序、讲面子、讲权限。<strong>每个零件都没错，整台机器却停不下来。</strong>这就是为什么它严格说不是一部反战片——反战片要你害怕战争，这部片要你盯着<strong>一条指令如何在每个环节都合规的情况下，走完一条没有任何人能叫停的路</strong>。</p>
+    <p><strong>与第 46 期《大独裁者》显式切割（同为政治讽刺，方向刚好相反）：</strong>第 46 期的副框架是「<strong>一部被现实追上的讽刺</strong>」——1940 年上映时美国尚未参战，纳粹的凶险是<strong>后来</strong>才追上来的，卓别林在 1964 年自传里自己点破「若早知道集中营的真实规模就不会拍成喜剧」。而本片 1964-01-29 公映，<strong>距古巴导弹危机只有一年多</strong>：那些词、那些推演、那种「按按钮就会自动报复」的想象，<strong>早已写在当时的文件与报刊里了</strong>，缺的只是有人把它念出声。<strong>一次是现实后来追上电影，一次是电影追上了已经在那儿的现实。</strong></p>
+    <p><strong>再切两刀：</strong>与第 43 期《回到未来》「失败商品被电影借尸还魂」、第 49 期《天使爱美丽》「没拍真实的巴黎，后来巴黎长成了它的样子」不同——那两次是<strong>电影外溢到现实</strong>（一辆车、一座城），这次是<strong>现实本来就在文件里，电影只是把它搬上银幕</strong>；与第 39 期「独立电影变成一门生意」、第 45 期「减法↔加法」、第 55 期「梦想的产权」也不复用。<strong>本期的主框架只做一件事：把「荒诞是既有的，不是虚构的」这一条，摆到你面前。</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>同一年，两部片；同一个人，三个岗位</h2>
+    <p><strong>副框架 · 一次天然的对照实验。</strong>1964 年还有一部《Fail-Safe》（亨利·方达主演），同样讲一次无法收回的核误击，拍得极严肃、几乎不带一点笑。库布里克一度考虑用法律途径阻挠它发行，最后打消了念头。六十年过去，被反复重看、被搬进课堂的是那部「笑话」。<strong>这不是谁赢了的比赛，而是同一个前提被用两种语气各讲了一遍：恐惧讲一遍，笑声讲一遍，哪一遍更让人坐不住？</strong>本卡片不替你裁决，只把这次对照摆出来。<br>
+    <strong>切割：</strong>与第 26 期《触不可及》「同一年四套系统同时开出量级悬殊的成绩单」、第 27 期《辛德勒的名单》「同一晚一桌牌」不同——那两次比的是<strong>成绩单与奖项</strong>，这次比的是<strong>两部作品对同一前提的两种语气</strong>。</p>
+    <p><strong>第三层 · 三个彼得·塞勒斯，三种「知道多少」。</strong>他把三个角色演成了三种信息量：联络官知道现场出了什么事，却进不了决策的房间；总统握着最高的名义权限，却只能靠一通电话了解远方；顾问懂得最多，却离执行最远。<strong>三个人加起来，仍然拼不出整件事的全貌。</strong>这与第 46 期《大独裁者》「一人分饰两角」的切割很干净：那次是<strong>同一个人的两面互为镜像</strong>（靠长相制造反差，流浪汉／独裁者），这次是<strong>三个不同岗位互相锁死</strong>（靠语气与权限制造反差，且三人几乎不碰面）。<strong>「一人多角」在这里不是炫技，是把「没人看得见全貌」这件事，直接做成了选角。</strong></p>
+    <p><strong>跨期注脚接续（第五例，隔 21 期）：</strong>第 35 期《雨中曲》的台账里写过一句「<strong>1989 年入选国家影片登记表首批 25 部</strong>」。<strong>本片正是同一批</strong>（1989-09-19 公布，25 部之一）。同一张保护名录、同一年、两部气质彻底相反的片：一部是好莱坞最甜的歌舞，一部是好莱坞最黑的笑话。<strong>一份名录要保住的不是一种口味，是「电影能走到多不一样」这件事本身。</strong></p>
+    <p><strong>库布里克导演线第 2 次（隔 38 期）：</strong>第 18 期《2001 太空漫游》在《视与听》2022 导演榜被推到第 1；本片同榜约第 46–50、影评人榜约第 196–202。<strong>同一位导演、同一套双榜，一部在顶端、一部在中段，问的却是同一件事：人还在不在自己造出来的系统的回路里？</strong>2001 把问题放在一台会思考的计算机上，本片把问题放在一条按手册走完的命令链上。<strong>这里只做同导演的对读，不复用第 18 期「越靠近电影工业排得越高」的榜单框架。</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>硬数据 · 一张口径对照表</h2>
+    <table>
+      <tr><th>项目</th><th>本次现查登记</th></tr>
+      <tr><td>片名 / 年份</td><td>奇爱博士 / Dr. Strangelove · 1964</td></tr>
+      <tr><td>导演 / 编剧</td><td>斯坦利·库布里克（时年 35 岁，兼制片）／ 库布里克 · 特里·索泽恩 · 彼得·乔治</td></tr>
+      <tr><td>原著</td><td>彼得·乔治《红色警戒》(Red Alert, 1958)，初版书名《两个小时的世界末日》</td></tr>
+      <tr><td>主演</td><td>彼得·塞勒斯（一人三角）／ 乔治·C·斯科特 ／ 斯特林·海登 ／ 基南·怀恩 ／ 斯利姆·佩金斯 ／ 彼得·布尔 ／ 詹姆斯·厄尔·琼斯</td></tr>
+      <tr><td>国别 / 语言 / 色彩</td><td>美国、英国合拍 · 英语（少量俄语）· 黑白</td></tr>
+      <tr><td>片长 / 上映</td><td>95 分钟通行 · 1964-01-29 美国公映 · 1965-05-06 中国香港公映</td></tr>
+      <tr><td>成本 / 票房</td><td>约 180 万美元 ／ 约 916–950 万美元（三源并列，不挑一个）</td></tr>
+      <tr><td>奥斯卡</td><td>第 37 届 4 提 0 中：最佳影片 · 导演 · 男主角 · 改编剧本</td></tr>
+      <tr><td>BAFTA / 其他奖</td><td>第 18 届 7 提 3 中（最佳影片 · 最佳英国片 · 最佳黑白艺术指导）＋ 联合国奖；WGA 最佳美国喜剧剧本；雨果奖最佳戏剧呈现；纽约影评人协会最佳导演</td></tr>
+      <tr><td>名录 / 榜单</td><td>1989 国家影片登记表首批 25 部；AFI 百大 1998 第 26 → 2007 第 39；AFI 百大喜剧第 3；视与听 2022 导演榜约 46–50 / 影评人榜约 196–202；TSPDT 第 65；Criterion 第 821</td></tr>
+      <tr><td>评分</td><td>豆瓣 8.8（取低值，压线）· IMDb 8.3（取低值，压线）· RT 98–99% / 观众 94–95% · MC 96–97（老片回溯分）</td></tr>
+    </table>
+    <div class="ver"><strong>版本第 32 次判定＝无陷阱。</strong>95 分钟为通行值；各源另记 93／98／102 分钟，多属 PAL 加速、地区发行与四舍五入口径差。<strong>不存在需要特意去找的「加长版」或「未删减版」</strong>——它从首映起基本就是这个长度。与第 30 期《无间道》「两个结尾」、第 44 期「最长版≠导演定本」、第 48 期「补得更全，未必更对」、第 54 期「哪一版才算看过」、第 55 期「为市场重剪」逐一切割：<strong>本期没有版本选择题，只有一张口径对照表。</strong>累计口径：删减／改判 10 · 无陷阱 27 · 更长≠更好 1 · 有陷阱 1 · 为市场重剪 1。</div>
+  </div>
+
+  <div class="ask">
+    <small>留一个问题给你</small>
+    <p>看完之后可以想想：<strong>如果每个环节的人都按规矩办了事，那该由谁来解释结果？</strong></p>
+    <p>这部片不替你回答。它只是把一张圆桌、一条命令链、和一屋子认真讲程序的人，原样摆在那儿，然后让你自己笑到一半停下来。<strong>它值得一看，不是因为它预言了什么，而是因为它把「没人负责」这件事，拍得如此井井有条。</strong></p>
+  </div>
+
+  <div class="foot">
+    第 56 期 · 2026-12-04 · 评分与硬数据均经本次现查 · 全片不剧透、不引用台词与曲名<br>
+    <a href="../index.html">← 返回全部 56 期索引</a>
+  </div>
+
+</div>
+</body>
+</html>
