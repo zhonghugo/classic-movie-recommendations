@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 机器人总动员</title>
+<style>
+  :root{
+    --bg:#0a0c0b; --panel:#131715; --panel2:#1a201c; --line:#2a322c;
+    --tx:#f0ece4; --tx2:#b9b3a6; --tx3:#7f7a6e;
+    --acc:#dfb055; --acc2:#74a6b4; --warn:#d9764f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--tx);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; padding:40px 20px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--tx3);text-transform:uppercase;margin-bottom:10px}
+  h1{font-size:32px;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px}
+  .en{font-size:15px;color:var(--tx3);font-style:italic;margin-bottom:18px}
+  .meta{font-size:13px;color:var(--tx2);display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:24px}
+  .meta span{white-space:nowrap}
+  .scores{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .score{
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:12px 16px;min-width:112px;
+  }
+  .score b{display:block;font-size:22px;color:var(--acc);line-height:1.2}
+  .score small{color:var(--tx3);font-size:11.5px}
+  .note{font-size:12.5px;color:var(--tx3);margin-bottom:28px;line-height:1.7}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;margin-bottom:18px}
+  h2{
+    font-size:15px;color:var(--acc);letter-spacing:.06em;margin-bottom:12px;
+    display:flex;align-items:center;gap:9px;
+  }
+  h2::before{content:"";width:3px;height:15px;background:var(--acc);border-radius:2px}
+  p{color:var(--tx2);font-size:14.6px;margin-bottom:11px}
+  p:last-child{margin-bottom:0}
+  strong{color:var(--tx);font-weight:600}
+  ul{list-style:none;color:var(--tx2);font-size:14.6px}
+  li{padding-left:16px;position:relative;margin-bottom:11px}
+  li:last-child{margin-bottom:0}
+  li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--acc2)}
+  .quote{
+    border-left:2px solid var(--acc2);padding:4px 0 4px 16px;margin:16px 0 0;
+    color:var(--tx);font-size:15px;font-style:italic;
+  }
+  .quote em{display:block;font-style:normal;color:var(--tx3);font-size:12.5px;margin-top:7px}
+  .ver{background:var(--panel2);border:1px dashed var(--line);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:13.5px;color:var(--tx2)}
+  .ask{
+    background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--warn);
+    border-radius:10px;padding:16px 18px;margin-top:16px;font-size:14.2px;color:var(--tx);
+  }
+  .ask small{display:block;color:var(--tx3);font-size:12.5px;margin-bottom:6px;letter-spacing:.08em}
+  .ask p{color:var(--tx);margin-bottom:10px}
+  table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  th{background:var(--panel2);color:var(--acc);font-weight:600;font-size:12.5px}
+  td{color:var(--tx2)}
+  td:first-child{color:var(--tx);white-space:nowrap}
+  .redline{background:rgba(217,118,79,.07);border:1px dashed var(--warn);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+  .redline h2{color:var(--warn)}
+  .redline h2::before{background:var(--warn)}
+  .redline ul li::before{background:var(--warn)}
+  .foot{font-size:12.5px;color:var(--tx3);text-align:center;padding:14px 0 4px;line-height:1.8}
+  .foot a{color:var(--acc2);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">每日经典电影推荐 · 第 57 期</div>
+  <h1>机器人总动员</h1>
+  <div class="en"><span>WALL·E (2008)</span>&nbsp;·&nbsp; 导演 安德鲁·斯坦顿 (Andrew Stanton) &nbsp;·&nbsp; 编剧 安德鲁·斯坦顿 / 吉姆·里尔顿 / 彼特·道格特 &nbsp;·&nbsp; 配音 本·贝尔特 / 艾丽莎·奈特 / 杰夫·格尔林 / 佛莱德·威拉特 / 西格妮·韦弗 &nbsp;·&nbsp; 配乐 托马斯·纽曼 &nbsp;·&nbsp; 皮克斯动画工作室制作 · 迪士尼发行</div>
+  <div class="meta">
+    <span>美国</span><span>动画 / 科幻 / 冒险</span><span>98 分钟（通行值）</span><span>彩色</span><span>美国 G 级</span>
+    <span>2008-06-27 美国公映</span><span>2026-08-19 中国内地首次公映</span><span>成本约 1.80 亿美元</span><span>全球约 5.21–5.27 亿美元</span>
+  </div>
+
+  <div class="scores">
+    <div class="score"><b>9.3</b><small>豆瓣 · 约 150.8 万人 · TOP250 第 16</small></div>
+    <div class="score"><b>8.4</b><small>IMDb · 约 133.5 万票</small></div>
+    <div class="score"><b>95%</b><small>RT 专业 · 254 评 · 观众 90%</small></div>
+    <div class="score"><b>95</b><small>MC · 39 评 · 专业分高于大众分</small></div>
+    <div class="score"><b>6 提 1 中</b><small>第 81 届奥斯卡 · 全是硬项</small></div>
+    <div class="score"><b>2021</b><small>入选美国国家影片登记表</small></div>
+  </div>
+  <div class="note">
+    <strong>口径说明（均经本次现查）：</strong>豆瓣 <strong>9.3／约 1,508,515 人评</strong>，位列豆瓣电影 TOP250 第 16，也是皮克斯作品里豆瓣分最高的一部；IMDb <strong>8.4／约 1,334,746 票</strong>；烂番茄专业新鲜度 <strong>95%（254 评）</strong>、观众爆米花 <strong>90%（约 25 万票）</strong>；Metacritic <strong>95/100（39 评）</strong>。另见媒体口径「152 万人评 9.3」「IMDb 1.4M 票」等，属不同时间快照，<strong>并列登记，不挑一个假装权威</strong>。片长各源记 97／98 分钟，通行值 <strong>98 分钟</strong>；票房各源 <strong>5.21 亿／5.27 亿美元</strong>（约 2.9 倍成本），口径含不含后续发行不一，同样并列。<br>
+    <strong>选片线（本期只登记，不立新写法）：</strong>豆瓣 <strong>9.3</strong>、IMDb <strong>8.4</strong>，两条选片线<strong>都大幅过线、都不压线</strong>。前 56 期里「压线」已被写过五种形状（第 42 期落差／第 44、49 期反类型片结构性吃亏／第 47 期第三种写法／第 54 期「这条线是时间的函数」／第 55 期「票仓结构」），本期<strong>一种都不复用，也不立第六种</strong>：<strong>连续第 16 期不把评分摆成框架</strong>，这里只做客观登记。同样，<strong>「结局已知」六格立满，连续第 10 期不用、也不硬立第七种</strong>。<strong>专业分（MC 95）高于大众分</strong>这一项也只登记，<strong>不重摆「大众 vs 专业」的老框架</strong>（第 41 期已用尽）。<br>
+    <strong>节奏与线路：</strong>上期 <strong>95 分钟 · 1964 · 美英 · 黑白 · 冷战政治讽刺 · 极冷 · 密集室内对白</strong>；本期 <strong>98 分钟 · 2008 · 美国 · 彩色 · 动画科幻 · 暖 · 几乎零对白</strong>——<strong>年代前推 44 年、黑白→彩色、真人→动画、冷战讽刺→末世温情、冷→暖、把话堆满→把话腾空</strong>，六项掉头，片长几乎持平、同落 90–130 中短档，正好落在上期台账写的「第 57 期宜换气质」。逐条核过并避开：<strong>黑白／1960 年代／政治讽刺／冷战／库布里克线</strong>（56 期刚用，须隔 ≥10 期）、上期三框架（「没有发明荒诞」／「同一年两部片一正一谐」／「三个彼得·塞勒斯＝三种信息量」）、「防收尾影像被摘出来」红线、第 38 类剧透源、「原著书名撞电子游戏＋超长原名被截断」检索词形状；以及印度线／2016／体育／阿米尔·汗（55）、华语线／王家卫／2000 年线／香港线／爱情文艺线（54，须隔 ≥10 期，<strong>华语线仍须隔至 12-12 之后</strong>）、1991／戴米（53）、2014／韦斯·安德森／德国（52）、1999／沃卓斯基（45）、1960／希区柯克（50）、1966／莱昂内／西部（48）、韩国／奉俊昊（47）、1940／卓别林（46）、1962／里恩（44）、日本线（34／40）、二战犹太题材（已 2 次）、诺兰／斯皮尔伯格／泽米吉斯／昆汀导演线、歌舞片线、默片、奇幻史诗。<strong>动画线第 4 次</strong>（第 3 期《千与千寻》、第 23 期《寻梦环游记》、第 33 期《疯狂动物城》，距最近一期隔 24 期），按第 56 期台账给第 57 期留的绿灯启用，<strong>换切入避开第 31 期《城市之光》「无对白」角度</strong>；<strong>2008 年线首开 · 皮克斯／安德鲁·斯坦顿导演线首开 · 声音设计角度首开</strong>。<strong>搏击俱乐部与肖申克仍按台账留收尾。</strong><br>
+    <strong>台账偏离说明：</strong>本期为<strong>池外新增</strong>（候选池无此片、无此年代与类型组合），池内条目一部未动，<strong>连续第 10 期池外</strong>（48–57）。<strong>本卡片不把这片按任何单一关系类型来读</strong>——爱情文艺线 54 期刚用、须隔 ≥10 期；本期只在「剧透红线」里把这类宣传当作<strong>需要防的载体</strong>登记，不指认任何关系状态、不引用任何一句宣传语。
+  </div>
+
+  <div class="redline">
+    <h2>剧透红线（不建在「结局」上，建在「开头」上）</h2>
+    <p>先想一个问题：<strong>如果一部电影的前二十几分钟几乎没有一句传统对白，而网上到处都是「几分钟看完」「高能片段」「名场面合集」——那它最容易被剧透掉的，究竟是结尾，还是开头？</strong>答案是：<strong>开头那段时长本身</strong>。它看起来像「铺垫」，像「可以快进的空白」，于是被各种速看剪成三十秒的背景介绍；可那二十几分钟恰恰是全片唯一一次、把整套机械语汇和那种孤独感慢慢装进你身体里的机会。<strong>抽掉它，后面所有情绪都没有来处。</strong>所以本期红线不围着「最后怎么样」转，围着<strong>「别让任何人替你把开头跳过去」</strong>。</p>
+    <p><strong>显式切割：</strong>第 56 期《奇爱博士》防的是<strong>收尾影像</strong>（一组会动的画面先于全片到达），本期防的是<strong>开头的一段时长</strong>（被压缩、被跳过）——一次是尾部，一次是头部；一次是画面，一次是时间。与第 31 期《城市之光》再切一刀：那次谈的是<strong>片内</strong>——默片拿走语言之后靠肢体与字幕卡补位；这次谈的是<strong>片外</strong>——一段时长在传播里被别人替你剪短，<strong>本卡片不讨论「没有对白」这件事本身</strong>。与第 21 期「防过程」切割：那次防的是<strong>推理步骤被提前告知</strong>（信息），这次防的是<strong>一段时长被剪掉</strong>（时长）；与第 43 期「防倒计时」切割：那次是时间被标上数字，这次是时间被抽走；与第 51 期「长不是体量是论点」切割：那次说的是<strong>全片长度</strong>，这次说的是<strong>局部一个段落的功能</strong>。<strong>「结局已知」六种形状已立满，本期不硬立第七种。</strong></p>
+    <ul>
+      <li><strong>第一雷（新增第 39 类剧透源＝以「亲子片单／合家欢推荐／适合带孩子看的 N 部动画」姿态出现的清单体推荐文）：</strong>本片是 G 级、皮克斯、主角造型又极讨喜，于是被大量收进「适合全家看」的片单。麻烦在于：这类清单为了证明「安全、有益、有教育意义」，<strong>常常顺手把故事走向、主题和落点一次写全，而它看起来最不像剧透</strong>。与第 30 类「无剧透推荐文案」（第 48 期）切割：那次是<strong>单篇</strong>文案、承诺「不剧透」；这次是<strong>清单体</strong>，理由是<strong>年龄分级</strong>而非承诺。与第 35 类「角色百科／系列宇宙时间线」切割：那次是目录，这次是片单。按第 47 期首写、第 48 期固化的纪律：<strong>本卡片只登记这类文章的写法，不转述其中任何一句。</strong></li>
+      <li><strong>第二雷（第 34 类「静态美学图像」复发，换载体登记、不新增类）：</strong>片中若干画面被做成壁纸、表情包、婚礼剪辑与短视频封面长期流通，<strong>它们不写剧情，却把「该在哪一秒动容」提前替你定好了</strong>。与第 52 期「防画框被摘出来」切割：那次是不动的单帧构图被装进画框，这次是画面被<strong>改造成一个可复用的浪漫符号</strong>；与第 55 期「决赛高光／名场面」短视频切割：那次剪的是<strong>赛事最后几十秒</strong>，这次流通的是<strong>脱离了前后文的静态图</strong>。<strong>只登记写法，不描述任何一张图，也不转述配文。</strong></li>
+      <li><strong>第三雷（第 54 期「防关系状态被提前定论」复发，但换载体＝发行档期与营销物料）：</strong>2026 年内地公映被安排在七夕，宣传文案几乎一致地把两位角色的关系<strong>一次性说死</strong>。与第 54 期切割：那次防的是<strong>影评长文／隐喻解码</strong>替你判「算不算发生」，这次防的是<strong>发行方自己的档期与物料</strong>替你判「这算什么」；一个是解读，一个是营销。<strong>本卡片不指认任何关系状态，也不引用任何一句宣传语。</strong></li>
+      <li><strong>第四雷（检索词雷第 32 次，新形状＝片名短到会被当成打错，而角色名又已独立成 IP）：</strong>官方片名是一个带间隔号的缩写，短得不像一个词，搜索引擎常把它当输入错误去<strong>自动补全</strong>，补全结果里混着同名玩具、游戏、周边与各种衍生账号；中文译名另有港台版本，而主角的名字如今已是一个<strong>可以脱离电影独立流通的形象</strong>。与第 55 期「片名缺宾语被补完」、第 56 期「超长原名被截断」逐一切割：那两次是<strong>名字太长或成分不全、被补完</strong>，这次是<strong>名字太短、被当成输错</strong>；与第 22 期译名雷、第 48 期「一名六译」切割：这次不只是多译，是<strong>官方片名本身就不像一个可检索的词</strong>。认准 <strong>2008、皮克斯、安德鲁·斯坦顿、98 分钟、G 级、本·贝尔特</strong>。</li>
+    </ul>
+    <p><strong>剧情梗概（安全区，只到官方公开前提）：</strong>故事设定在约七百年后（官方资料常写公元 2805 年）。<strong>地球早已被垃圾填满，人类乘船离开，只留下一台清扫机器人</strong>，日复一日把废料压成方块、整理成山，顺手把捡到的小玩意儿收进自己的住处。它按一条几百年前写下的指令工作，把这件事做了很久很久。某天，一台白色的探测机器人从天而降，奉命在这片废墟上做一次勘察，它的世界第一次有了别人的脚印。<strong>到这儿为止，片子只交代了一件事：一个独自运转了太久的秩序，被一个外来者打断了。</strong></p>
+    <div class="ver">我们停在这里。勘察任务是什么、找到了什么、它后来去了哪、以及船上的人过得怎样——<strong>一个字不写，也不给任何暗示</strong>。片尾字幕滚完之前，请别搜「结尾」「最后一场」「名场面」，别看「几分钟看完」，别翻任何「适合孩子看的动画」清单，也别去查片尾曲名。<strong>这部片最省事的一次剧透，是三十秒看完一段你本来该用九十八分钟慢慢待在那儿的时间。</strong></div>
+  </div>
+
+  <div class="card">
+    <h2>剧情梗概 · 亮点所在</h2>
+    <ul>
+      <li><strong>一台机器靠声音和动作立住，不靠台词。</strong>给主角造声的是<strong>本·贝尔特</strong>——《星球大战》里 R2-D2 的声音设计者。他用履带、伺服电机、电流、老旧磁带机与放映机的杂音，拼出一整套「说话」的方式：好奇、犹豫、高兴、被吓一跳，全在<strong>音高、节奏和停顿</strong>里。角色没有一句传统对白，观众却在开场几分钟内就读懂了它。<strong>这不是「没有对白」，是对白被拆成了音色</strong>——三样东西（声音、动作、物件）同时承担叙事，一条通道都不空闲。</li>
+      <li><strong>世界观靠「剩下什么」建立，不靠谁解释。</strong>没有新闻播报、没有旁白、没有「若干年后」的字幕卡。压成方块的垃圾山、还在按旧指令运转的设备、反复出现的旧商标、被小心收起来的小物件——<strong>一个文明的全部线索都堆在画面边缘</strong>，得你自己翻出来。它不解释世界怎么变成这样，它让你像考古一样，从遗留物里把世界拼回去。</li>
+      <li><strong>它把最难的一件事交给了「重复」。</strong>压缩、分类、搬运、收藏，镜头耐心地看着同一套动作一遍遍发生，不催、不剪碎、不配一段解释性的音乐。这种耐心在后来的动画里几乎绝迹，但它正是全片的地基：<strong>只有先陪它把日子过够，你才会明白「有人来了」这件事有多大。</strong></li>
+      <li><strong>它拿的奖，几乎全是「硬项」。</strong>第 81 届奥斯卡 <strong>6 提 1 中</strong>：拿下<strong>最佳动画长片</strong>，另获最佳原创剧本、最佳原创配乐、最佳原创歌曲、最佳音效剪辑、最佳音效混音 <strong>5 项提名</strong>——<strong>一部动画片去敲了剧本、音乐、声音三扇通常不留给动画的门</strong>。此外还有第 66 届金球奖最佳动画长片、第 36 届安妮奖 6 项大奖、第 62 届 BAFTA 最佳动画长片。<strong>2021 年入选美国国会图书馆国家影片登记表</strong>。</li>
+      <li><strong>影评人和观众罕见地站在一边。</strong>RT 专业 <strong>95%（254 评）</strong>、观众 <strong>90%（约 25 万票）</strong>、MC <strong>95（39 评）</strong>，豆瓣 <strong>9.3／约 150.8 万人</strong>、IMDb <strong>8.4／约 133.5 万票</strong>。专业分甚至略高于大众分——这里<strong>只登记数字，不把它摆成「大众 vs 专业」的老框架</strong>（第 41 期已用尽）。</li>
+      <li><strong>它从一句随口的问题长出来。</strong>1994 年，皮克斯四位核心在一次午餐上聊出了《虫虫特工队》《怪兽公司》《海底总动员》的创意；斯坦顿顺口问了一句「<strong>如果人类离开地球，有人忘了关掉最后一个机器人呢？</strong>」，并在餐巾纸上画下草图。这个问题被搁了 <strong>14 年</strong>才拍出来。<strong>先有一个设定级的问题，再花十几年去推演它的一天怎么过——这和「先有情节再补设定」是两种完全不同的写法。</strong></li>
+      <li><strong>技术上的「请教」是认真的。</strong>为做太空段落，团队研究上世纪四五十年代的太空艺术画，请教 NASA 喷气推进实验室的科学家，钻研火星探测器的设计原理；导演也说过受 1968–1982 年一批科幻片影响（其中包括第 18 期推过的《2001 太空漫游》）。<strong>这里只做事实登记，不做跨期对读</strong>——上期刚用过「跨期注脚接续」，本期不复用。</li>
+      <li><strong>它在很多人心里是「早就看过的老片」，对内地院线却不是。</strong>2008-06-27 美国公映，<strong>2026-08-19 才在中国内地首次公映</strong>，中间隔了 18 年。所以这一期推荐的其实有两层：一部被时间验证过的经典，和一次刚刚才补上的、本该属于大银幕的观看。</li>
+    </ul>
+    <div class="quote">「它把『讲清楚』这件事，从台词里搬了出来。」<em>——本卡片对这部片的一句话读法。下面两张卡片，都在解释这句话。</em></div>
+  </div>
+
+  <div class="card">
+    <h2>为什么值得一看 · 叙事不在台词里</h2>
+    <p>先想一个问题：<strong>如果一部电影的前二十几分钟几乎没有人「说话」，那它靠什么让你明白发生了什么，并且开始在乎？</strong></p>
+    <p>大多数电影把「讲清楚」这件事交给台词：谁是谁、要干什么、世界怎么了，总有人开口说明。这部片把同一份工作<strong>拆给了三样东西</strong>——<strong>声音</strong>（一台机器的音色与停顿）、<strong>动作</strong>（同一套劳作被耐心地重复）、<strong>物件</strong>（被留下又被收起来的破烂）。三条通道并行，一条都不闲着。所以它真正考验的不是耐心，是<strong>你愿不愿意换一套读法</strong>：别看谁说了什么，看它怎么停一下、怎么把一个小玩意儿收好、怎么在几百年的重复里替自己留出一小块地方。</p>
+    <p>这也解释了本期为什么把红线建在「开头」上：<strong>它最要紧的部分，恰好发生在最没有「信息量」的时刻</strong>。这类时刻在任何速看剪辑里都会被第一批剪掉，可它们才是后面所有情绪的来处。<strong>你不是在被考验能不能坐住，你是在被邀请用别人的方式，重新学会「看」。</strong></p>
+    <p><strong>与第 31 期《城市之光》显式切割：</strong>第 31 期是默片，讲的是<strong>语言被拿走之后，靠肢体与字幕卡补位</strong>——一次「减法之后的补位」，讨论的是「没有语言怎么办」。本片不缺信息，它只是<strong>把语言换成了三条并行通道</strong>——一次「换轨之后的并行」，讨论的是「不用语言怎么把信息给足」。一次做减法，一次换载体，方向相反。</p>
+    <p><strong>与第 56 期《奇爱博士》显式切割（同为走极端，方向刚好相反）：</strong>上期靠<strong>密集的室内对白</strong>把荒诞一句句念出来，台词是全片的主材料，人多到谁都看不见全貌；本期靠<strong>几乎没有对白</strong>把一切演出来，台上常常只剩一个。<strong>一次把语言堆满，一次把语言腾空</strong>；上期让你笑到一半停下来，本期让你在安静里慢慢坐热。再切两刀：与第 18 期「把台词数成比例」按<strong>量 vs 载体</strong>切割（那次数的是多少句，这次问的是话由什么发出）；与第 45 期「信息密度」切割（那次是满屏信息，这次零对白却信息一点没少）——<strong>密度从来不等于台词量。</strong>第 52 期「三个年代三种画幅」、第 55 期「梦想的产权」、第 56 期「没有发明荒诞」三套框架均不复用。<strong>本期主框架只做一件事：把「讲清楚不必靠说」这一条，摆到你面前。</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>一个文明的线索，都剩在背景里</h2>
+    <p><strong>副框架 · 世界观是考古学式的。</strong>它不给你一份说明书。你只能从<strong>留下来的东西</strong>里拼：被压成方块的废料、还在运转的旧设备、一个反复出现的商标、一台按几百年前指令工作的机器、以及被某台机器当成宝贝收起来的小零碎。<strong>没有人站出来朗读主题</strong>，环保、消费、自动化、久坐这些最重的判断，全放在画面最不起眼的地方。<strong>它把判断给你，但不替你念出来。</strong><br>
+    <strong>切割：</strong>与第 52 期《布达佩斯大饭店》「不存在的国家被道具做实」正好相反——那次是<strong>无中生有</strong>（一个虚构的战间期国家，靠道具一点点造出来），这次是<strong>从有到无</strong>（一个被废弃的世界，靠遗留物被认出来）。<strong>一次是造，一次是剩。</strong>与第 49 期「没拍真实的巴黎，后来巴黎长成了它的样子」切割：那次是电影外溢到现实，这次是现实只以残骸的形式留在片内。</p>
+    <p><strong>第二层 · 声音设计者本人就是一条线索。</strong>本·贝尔特在《星球大战》里造过 R2-D2——那也是一台「不会说话、人人都懂」的机器。把「一个金属壳子怎么演出情绪」这件事做到被学院认账，他不是第一次；本片第 81 届奥斯卡的<strong>音效剪辑与音效混音双提名</strong>，正是这套手艺被放进硬项里的证据。<strong>这里只做事实登记，不借它去做跨作品对读。</strong></p>
+    <p><strong>第三层 · 它从一个问题长出来，不是从一个故事。</strong>1994 年那张餐巾纸上的，是一个<strong>设定级的问题</strong>：「如果人类离开地球，有人忘了关掉最后一个机器人呢？」多数片子先有情节再补设定，这片反过来——用 14 年去推演「那台机器的一天会怎么过」。所以它的第一幕不像开场，更像一份观察记录：<strong>那段慢得理直气壮的时间，不是在铺垫情节，它就是在回答问题本身。</strong>与第 51 期「三小时没有一句催促／连载节奏翻译成片长」切割：那次谈的是<strong>全片的整体节奏</strong>，这次谈的是<strong>开场一个段落的功能</strong>；与第 43 期「未来已过期」「防倒计时」切割：那次是时间被标上数字，这次是时间被用来做观察。</p>
+    <p><strong>一层当下注脚（不立框架）：</strong>2026-08-19，它在内地第一次公映，距美国首映 18 年。<strong>一部被无数人在小屏幕上「看过」的片，直到今年才第一次以它本该被看的方式抵达影院</strong>——这件事本身就值得单独记一笔，但本卡片不把它写成「时间的函数」（第 54 期已用过、不复用）。</p>
+  </div>
+
+  <div class="card">
+    <h2>硬数据 · 一张口径对照表</h2>
+    <table>
+      <tr><th>项目</th><th>本次现查登记</th></tr>
+      <tr><td>片名 / 年份</td><td>机器人总动员 / WALL·E · 2008</td></tr>
+      <tr><td>导演 / 编剧</td><td>安德鲁·斯坦顿 ／ 安德鲁·斯坦顿 · 吉姆·里尔顿 · 彼特·道格特</td></tr>
+      <tr><td>配音</td><td>本·贝尔特 ／ 艾丽莎·奈特 ／ 杰夫·格尔林 ／ 佛莱德·威拉特 ／ 西格妮·韦弗 ／ 约翰·拉岑伯格 ／ 凯茜·纳基麦</td></tr>
+      <tr><td>配乐 / 声音设计</td><td>托马斯·纽曼（原创配乐）／ 本·贝尔特（角色声音与音效）</td></tr>
+      <tr><td>国别 / 类型 / 分级</td><td>美国 · 动画 / 科幻 / 冒险 · 彩色 · 美国 G 级</td></tr>
+      <tr><td>片长 / 上映</td><td>98 分钟通行 · 2008-06-27 美国公映 · 2026-08-19 中国内地首次公映</td></tr>
+      <tr><td>成本 / 票房</td><td>约 1.80 亿美元 ／ 约 5.21–5.27 亿美元（两源并列，约 2.9 倍）</td></tr>
+      <tr><td>奥斯卡</td><td>第 81 届 6 提 1 中：最佳动画长片（获奖）＋ 原创剧本 · 原创配乐 · 原创歌曲 · 音效剪辑 · 音效混音（提名）</td></tr>
+      <tr><td>其他奖</td><td>第 66 届金球奖最佳动画长片；第 36 届安妮奖 6 项；第 62 届 BAFTA 最佳动画长片（另获最佳音乐、最佳音效提名）</td></tr>
+      <tr><td>名录 / 榜单</td><td>2021 美国国家影片登记表；豆瓣电影 TOP250 第 16（皮克斯作品豆瓣最高分）</td></tr>
+      <tr><td>评分</td><td>豆瓣 9.3（约 150.8 万人）· IMDb 8.4（约 133.5 万票）· RT 95%（254 评）/ 观众 90% · MC 95（39 评）</td></tr>
+    </table>
+    <div class="ver"><strong>版本第 33 次判定＝无陷阱。</strong>98 分钟为通行值，各源另记 97 分钟，属四舍五入口径差；<strong>不存在需要特意去找的「加长版」「导演剪辑版」或「未删减版」</strong>，2026 年内地公映亦为同一正片、未见官方删减记载。与第 30 期《无间道》「两个结尾」、第 44 期「最长版≠导演定本」、第 48 期「补得更全，未必更对」、第 54 期「哪一版才算看过」、第 55 期「为市场重剪」逐一切割：<strong>本期没有版本选择题，只有一张口径对照表。</strong>累计口径：删减／改判 10 · 无陷阱 28 · 更长≠更好 1 · 有陷阱 1 · 为市场重剪 1。</div>
+  </div>
+
+  <div class="ask">
+    <small>留一个问题给你</small>
+    <p>看完之后可以想想：<strong>如果一句话都不用说也能把一件事讲明白，那我们平时急着解释的那些话，到底是在补什么？</strong></p>
+    <p>这部片不替你回答。它只是把一台机器、一堆别人不要的破烂、和一段谁都不肯替你压缩的时间，原样摆在那儿。<strong>它值得一看，不是因为它讲了一个多新鲜的故事，而是因为它把「看」这件事，重新还给了你。</strong></p>
+  </div>
+
+  <div class="foot">
+    第 57 期 · 2026-12-05 · 评分与硬数据均经本次现查 · 全片不剧透、不引用台词与曲名<br>
+    <a href="../index.html">← 返回全部 57 期索引</a>
+  </div>
+
+</div>
+</body>
+</html>
