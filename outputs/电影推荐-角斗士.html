@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 角斗士</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 65 期</span><span>2026-12-16</span></div>
+
+    <h1>角斗士</h1>
+    <p class="en">Gladiator</p>
+    <p class="meta"><b>2000</b> · 美国 / 英国 · 彩色 · 155 分钟 · 剧情 / 动作 / 历史 / 冒险<br>
+      导演 <b>雷德利·斯科特</b> · 主演 罗素·克劳、杰昆·菲尼克斯、康妮·尼尔森、理查德·哈里斯、德里克·雅各比<br>
+      又名《帝国骄雄》（中国香港）·《神鬼战士》（中国台湾）</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 8.5</span>
+      <span class="pill">IMDb 8.5</span>
+      <span class="pill">RT 80% · 观众 87%</span>
+      <span class="pill">MC 67</span>
+      <span class="pill">奥斯卡 12 提 5 中</span>
+    </div>
+    <p class="honor">第 73 届奥斯卡最佳影片 · 最佳男主角（罗素·克劳）· 最佳服装设计 · 最佳音响 · 最佳视觉效果（导演、男配、原著剧本、摄影、原创配乐、剪辑、艺术指导 7 项提名未中）· 第 58 届金球奖最佳剧情片 · 最佳原创配乐 · BAFTA 最佳影片 · 摄影 · 剪辑 · 艺术指导 · IMDb TOP250 第 31 · 全球票房约 4.65 亿美元（成本约 1.03 亿）</p>
+
+    <div class="lead">一个已经赢得一切的人，怎样在被夺走一切之后继续站立。它把宏大的帝国兴衰，压回到一个最私人的念头上——一个征战多年的人只想回家；而历史偏不允许。这份「想回的地方回不去、想守住的人守不住」，是整部片子的发动机。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>罗马帝国的一位大将军刚打完一场硬仗，受到老皇帝赏识，被有意立为继承人。这份超越亲情的宠爱招来太子的嫉恨；一场变故之后，老皇帝骤逝、太子登基，将军的家被抄、家人未能幸免，他自己死里逃生。</p>
+    <p>回到故乡只见到废墟的他走投无路，卖身为奴，从统帅千军的大将军沦为供人取乐的角斗士。凭着一身武艺与不肯低头的气性，他一步步从底层打上来，最终走进罗马最大的那座角斗场——那个毁掉他家庭的人，就在看台上。</p>
+    <p class="pt last">我们停在这里：进了竞技场之后发生什么、他最终走向哪里、两个人各自的结果，一个字都不写。任何台词，以及任何一个名场面的内容，也不引用。</p>
+    <div class="stop"><b>我们的剧透红线</b>　这片子的危险不是「谁赢谁输」四个字，而是那句人人都会顺口接上的台词，和「后来呢」这三个字。身份的落差是海报和预告片就公开的前提，可以知道；但从踏入竞技场起的每一步、结尾那一格，以及那几句被引用了二十多年的话，都是它真正的骨头。请把它当成第一次听说，而不是「那句台词出自的电影」。</div>
+
+    <div class="ver"><b>版本这件事</b>　通行公映版 155 分钟（IMDb 记 2 小时 35 分，同一口径）；另有约 171 分钟的加长版，多出十六分钟上下。加长版常被人当作「更全」，但多出来的是段落，不是把故事讲得更清楚；首次看选 155 分钟公映版即可。这是「更长≠更好」这一格的又一次登记，不是新判断。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>史诗是手工搭出来的，不是键出来的。</b>罗马市中心由 200 名英国技术人员和 100 名马耳他工匠花了 19 周搭成；日耳曼森林那场戏拍了四天，射出 1.6 万支燃烧箭和 1 万支常规箭。竞技场只建了实物三分之一周长的一层，剩下的看台和万人欢呼靠实拍群众再复制完成——它赶在全面数字化的门槛上，用最笨的办法换来了最真的重量。</li>
+      <li><b>配乐是另一半的叙事。</b>汉斯·季默与丽莎·杰勒德联手，一个铺得宏大、一个唱得苍凉，把「回不去的故乡」写进了旋律里。很多年后人们记住的往往不只是画面，而是那段音乐响起时胸口发紧的感觉（曲名与歌词这里不引，留给你自己听）。</li>
+      <li><b>奖项落在哪一半，本身就是线索。</b>12 项提名拿到 5 项：影片、影帝、服装、音响、视觉效果；导演、剧本、摄影、配乐、剪辑、艺术指导全部落空。最大的奖和最重的技术奖都归了它，作者性的手艺一项没给——这跟上一期恰好掉了个个儿，只是登记这个形状，不做高低判断。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 8.5（各源 8.4–8.6 浮动，约 15 万–24 万人，未过 8.8 线）、IMDb 8.5（约 185 万–190 万票，TOP250 第 31，过线）——按「或」字口径靠 IMDb 单线达标，不写成破例，连续第 22 期不重摆评分框架，只登记。RT 专业 80%（265 评，均分 7.70）· 观众 87%（25 万+）、MC 67，专业分低于观众分，如实写上，不粉饰。</p>
+    <p class="last">更值得看的是它的位置：二十一世纪的古装史诗，是它把沉寂多年的类型重新点亮，后来一整批罗马、斯巴达、十字军题材都踩着它开的路。它不靠复杂取胜——故事线简单到一句话说完，靠的是把一个「回家」的愿望放得足够重，重到两小时的刀光和竞技场都压不住。看完大概会想问自己：如果回不去的地方已经回不去，你还往哪里走？</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科 / 影视站的「剧情介绍」「角色介绍」「人物关系」字段——常常从开场一路写到最后一镜；</li>
+        <li>那部 2024 年续集的宣传物料、背景介绍与「两部对照」文章——续集习惯把前作的结局当既定前提讲，这是这一类片最隐蔽的剧透入口；</li>
+        <li>以「结局解析」「历史原型对照」「隐喻解码」为标题的长文：前者交代结果，后两者会顺手判定谁能被当成英雄；</li>
+        <li>「几分钟看完」解说、经典台词合集、竞技场面混剪，以及借「史诗片必看 / 罗马历史片单 / 奥斯卡最佳影片盘点」姿态出现的清单体推荐文；</li>
+        <li>任何带「结局」「真相」「最后一场」「台词摘录」字样的搜索组合，以及预告片之外的宣传物料。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>当一个人被夺走名字、身份和归处，只剩下「活下去」这一件事时，他还剩下什么是别人拿不走的？先别急着回答。看完再回来想想：支撑他走到最后的，究竟是恨，还是别的什么？</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 64 期《日落大道》是 1950 年美国、110 分钟、黑白双人室内黑色电影、倒叙框架、工业自嘲；今天这部六项一起掉头：1950→2000、黑白→彩色、110→155 分钟、一间旧宅→整座罗马、室内对峙→竞技场大场面、回望过去→向前冲。(2000) 年线、雷德利·斯科特导演线、古罗马题材均为本系列首次。</p>
+      <p><b>一处显式切割</b>　奖项「落在影片与技术、不落在作者」的形状，与第 45 期「技术奖只进技术抽屉」不同：本片最佳影片与影帝都在，不是只有技术奖。另避开刚用过的怀尔德线、黑色电影、工业自嘲与「开场即终点」框架；动画线（第 57 期）、库布里克线（第 56 期）、华语线（第 63 期）均未到期；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分与口碑如实登记：豆瓣 8.5 未过线、IMDb 8.5 过线，靠单线达标，不写成破例；专业分低于观众分只登记、不复活旧框架。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 65 期</span><span>评分经现查核实 · 2026-12-16</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
