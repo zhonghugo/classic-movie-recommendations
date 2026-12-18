@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 好家伙</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 66 期</span><span>2026-12-18</span></div>
+
+    <h1>好家伙</h1>
+    <p class="en">Goodfellas</p>
+    <p class="meta"><b>1990</b> · 美国 · 彩色 · 146 分钟 · 剧情 / 传记 / 犯罪<br>
+      导演 <b>马丁·斯科塞斯</b> · 主演 罗伯特·德尼罗、雷·利奥塔、乔·佩西、洛兰·布拉科、保罗·索维诺<br>
+      又名《盗亦有道》（中国香港）·《四海好家伙》（中国台湾）</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 8.5</span>
+      <span class="pill">IMDb 8.7</span>
+      <span class="pill">RT 93% · 观众 97%</span>
+      <span class="pill">MC 92</span>
+      <span class="pill">奥斯卡 6 提 1 中</span>
+    </div>
+    <p class="honor">第 63 届奥斯卡最佳男配角（乔·佩西；影片、导演、改编剧本、剪辑、摄影 5 项提名未中）· 第 47 届威尼斯电影节最佳导演银狮奖（金狮提名）· 第 48 届金球奖 5 项提名 · BAFTA 最佳影片 · 最佳改编剧本 · 2000 年入选美国国家电影登记处 · AFI 百年百大 · 《视与听》影史百大第 63 · 成本约 2500 万 / 全球约 4700 万美元</p>
+
+    <div class="lead">黑帮片有两种看法：一种从顶层看权力，一种从街头看日子。这部是后者——它把一个黑帮分子的三十多年，拍成一份近乎日常的流水账：升迁、排场、家庭，还有始终没走远的暴力。真正让人后背发凉的，是它拍得那么有魅力，又那么不留情面。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>纽约东区一个穷小子从小厌恶读书，一心向往黑帮那副神气的做派。一次被捕后他守口如瓶、没有供出同伴，这份"讲义气"赢得了一位教父的赏识，从此他正式入行。</p>
+    <p>他和两位伙伴一路抢劫、经营非法生意，尝到金钱和地位带来的甜头，也把日子过成一场朝不保夕的狂欢。故事横跨三十多年，从街头小混混讲到这个世界的里里外外。</p>
+    <p class="pt last">我们停在这里：谁会在中途掉队、主角最终落到什么境地、那场被反复引用的著名冲突之后发生什么，以及最后那一格——一个字都不写。任何台词，也不引用。</p>
+    <div class="stop"><b>我们的剧透红线</b>　这片子的危险集中在"下场"两个字，和那几句被引用了三十多年的台词。它改编自真人真事，"后来怎样"在百科和原型生平里写得明明白白；海报与预告公开的前提可以知道，但中途的每一次转向、结尾那一格，以及那些被摘出来单传的话，都是它真正的骨头。请把它当成第一次听说，而不是"那句台词出自的电影"。</div>
+
+    <div class="ver"><b>版本这件事</b>　通行公映版 146 分钟（IMDb 记 2 小时 26 分，同一口径）；后来有周年纪念蓝光等发行，但没有官方加长版或未删减版的记载。想看的版本没有陷阱，按 146 分钟看即可。这是"无陷阱"这一格的又一次登记，不是新判断。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>节奏本身就是叙事。</b>塞尔玛·斯昆梅克的剪辑配上那段跟拍进夜总会的长镜头，把三十多年讲得像一趟停不下来的过山车；旁白不是旁观的讲解，而是人物自己的声音——你被直接拽进他的视角里。</li>
+      <li><b>把黑帮拍成了邻居。</b>这些人大白天领着普通人的生活：操心孩子的生日party、纠结晚餐的酱汁调得对不对，转头暴力就能解决一切。这种"日常与残忍同框"的质感，正是它区别于此前黑帮片的地方，也是它最原创的一笔。</li>
+      <li><b>表演与奖项都落在人身上。</b>乔·佩西凭这个角色拿下奥斯卡最佳男配角，德尼罗与利奥塔贡献了影史最被反复模仿的群像之一；斯科塞斯则凭本片捧回威尼斯最佳导演银狮奖。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 8.5（各源约 8.3–8.7 浮动，约 14.6 万人，未过 8.8 线）、IMDb 8.7（约 140 万票，稳居 TOP250 前列，过线）——按"或"字口径靠 IMDb 单线达标，不写成破例，连续第 23 期不重摆评分框架，只登记。RT 专业 93%（169 评，均分 9.20）· 观众 97%（25 万+）、MC 92（21 评，universal acclaim）；四个系统这次难得地一致。</p>
+    <p class="last">更值得看的是它的位置：这是《教父》之后改写黑帮片的一部。那部从顶层权力看家族，这部从街头日常看小人物——两部都不该被漏掉，但千万别当成同一类片子。它还是后来一整批"黑帮家庭"剧集的源头之一。看完大概会想问自己：当一种生活既给你尊严和刺激、又随时能把一切收走，你还认得出那是陷阱吗？</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比"结局"两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科 / 影视站的"剧情介绍""角色介绍"字段——常常从开场一路写到最后一镜；</li>
+        <li>真实人物的百科词条、原型生平与"后来怎样"类纪实文章——本片据真人真事改编，这类文本能直接把下场告诉你；</li>
+        <li>以"结局解析""角色下场""隐喻解码"为标题的长文：前者交代结果，后两者会替你判完这部片的态度；</li>
+        <li>"几分钟看完"解说、经典台词合集、名场面混剪，以及借"黑帮片必看 / 犯罪片盘点 / 奥斯卡最佳影片"姿态出现的清单体推荐文；</li>
+        <li>任何带"结局""真相""最后一场""台词摘录"字样的搜索组合，以及预告片之外的宣传物料。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>如果一种生活给了你地位和尊严，代价是随时可能被它连本带利收走一切，你会把它当成机会，还是当成陷阱？先别急着回答。看完再回来想想：真正让你移不开眼的，到底是那种生活的光鲜，还是它其实离我们并不远。</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 65 期《角斗士》是 2000 年美英、155 分钟、彩色古罗马群像史诗、手工实搭大场面、复仇动机；今天六项一起掉头：2000→1990、155→146 分钟、古罗马→纽约街头、史诗大场面→日常群像、复仇→上升与坠落、帝王将相→街头小子。(1990) 年线、斯科塞斯导演线均为本系列首次。</p>
+      <p><b>一处显式切割</b>　这是本系列第二部黑帮片，与第 5 期《教父》(1972) 相隔 61 期；同为黑帮题材但视角相反——那部从顶层权力看家族，这部从街头日常看小人物，只并排放置、不做高低比较。同时避开刚用过的 2000 年线、雷德利·斯科特、古罗马、罗素·克劳与"想回家"母题；动画线（第 57 期）、库布里克线（第 56 期）、华语线（第 63 期）均未到期；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：豆瓣 8.5 未过线、IMDb 8.7 过线，靠单线达标，不写成破例；不重摆评分框架。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 66 期</span><span>评分经现查核实 · 2026-12-18</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
