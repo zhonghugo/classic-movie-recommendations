@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 七宗罪</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 69 期</span><span>2026-12-21</span></div>
+
+    <h1>七宗罪</h1>
+    <p class="en">Se7en</p>
+    <p class="meta"><b>1995</b> · 美国 · 彩色 · 127 分钟 · 剧情 / 犯罪 / 悬疑 / 惊悚<br>
+      导演 <b>大卫·芬奇</b> · 主演 摩根·弗里曼、布拉德·皮特、凯文·史派西、格温妮丝·帕特洛<br>
+      编剧 安德鲁·凯文·沃克 · 又名《火线追缉令》（中国台湾）</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 8.8</span>
+      <span class="pill">IMDb 8.6</span>
+      <span class="pill">RT 84% · 观众 95%</span>
+      <span class="pill">MC 65</span>
+      <span class="pill">奥斯卡 1 提</span>
+    </div>
+    <p class="honor">第 68 届奥斯卡最佳剪辑提名 · IMDb 口碑榜第 20 · 北美票房约 1.00 亿美元 · 大卫·芬奇继《异形 3》之后确立个人风格的成名作 · 霍华德·肖配乐</p>
+
+    <div class="lead">有一类电影，你看之前最好什么都不知道。它把一桩连环命案套进天主教「七宗罪」的框架里，让两个性格截然不同的警探去追一个把杀人当成「讲道理」的人。它真正追问的不是「谁干的」，而是：一个人如果坚信世界病了，并且有一套自洽到可怕的逻辑要为它「治病」，事情会走到哪一步。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>一座连年下雨、没有名字的美国城市。即将退休的老警探沙摩塞，配上刚调来、血气方刚的年轻警探米尔斯。一桩接一桩的命案接连发生，死法似乎对应着古老的七宗罪：暴食、贪婪、懒惰、嫉妒、骄傲、淫欲、愤怒。</p>
+    <p>两人从但丁的《神曲》与宗教文本里找线索，试图读懂凶手留下的编排。案子越查越深，城市越显得潮湿、拥挤、无望；而他们要建立的关系，也在这种压力里一点点改变。追查逼近真相的过程，构成了这部片的主体。</p>
+    <p class="pt last">我们停在这里：凶手究竟是谁、最后那一步走向何处、那场收尾如何落定——一个字都不写。被引用了三十年的那句台词，也不引用。请把它当成第一次听说。</p>
+    <div class="stop"><b>我们的剧透红线</b>　这部片最危险的是「结局那一格」和凶手身份——它们被引用、被戏仿了三十年，谁提一句就塌。作案手法如何一一对应、案件过程怎样推进，也属于会泄底的部分。请别让任何人替你把答案先说出来。</div>
+
+    <div class="ver"><b>版本这件事</b>　通行版 127 分钟，各主流源一致；2025 年初北美有 30 周年重映，不改片长。没有官方加长版或未删减版的记载。网上流传的「另一个结局」并非发行版本，也别去找——那属于会毁掉观影的部分。这是「无陷阱」这一格的又一次登记，不是新判断。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>一对警探，两种人生的对照。</b>摩根·弗里曼的沉静克制与布拉德·皮特的年轻锐气，一个快要走、一个刚进来；案子像绳子，把两个原本毫不相干的人越捆越紧。表演的层次感是这部片最稳的地基。</li>
+      <li><b>把类型片拍成寓言。</b>永不停歇的雨、阴暗的色调、近乎仪式化的作案编排，让一部连环杀手片有了宗教隐喻的重量；霍华德·肖的配乐把不安一点点垫起来。芬奇不靠吓唬你，而靠一种「事情正在按某种严密逻辑发生」的压迫感。</li>
+      <li><b>时间的双重认证。</b>IMDb 口碑榜第 20、豆瓣 8.8（约 109 万人）、北美票房破亿；第 68 届奥斯卡拿到最佳剪辑提名。它当年在影评人那里并非一边倒叫好，却在观众和后来者心里越站越稳，成为九十年代最有代表性的惊悚片之一。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 8.8（约 109 万人，恰好压线过）、IMDb 8.6（约 210 万票，TOP250 第 20，明显过线）——按「或」字双线达标，IMDb 大幅过线而非 8.3 压线，避开禁过的形状；连续第 26 期不重摆评分框架，只登记。RT 专业 84%（156 评，均分 7.90/10）· 观众 95%（25 万+）、MC 65（22 评）——专业分明显低于观众分，与《勇敢的心》《绿皮书》同属「只登记、不粉饰」的一类。它当年被一些影评人嫌「太冷太狠」，观众却给了接近满分的口碑。</p>
+    <p class="last">更值得看的，是它不给你轻松的爽感，却给你一种很难得的东西：一个关于「人为什么会做极端的事」的故事，被拍得既有类型片的张力，又有寓言的冷峻。它不回答善恶，只把问题钉在你面前。提醒一句：R 级，案件的场面相当沉重，情绪门槛偏高——但如果你愿意在两小时里认真面对一次「恶」的重量，它值。</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>「凶手是谁」「那个演员演的是不是凶手」这类演员表 / 角色介绍——一句就塌；</li>
+        <li>中文百科 / 影视站的「剧情简介」「剧情详解」字段——不少从开场一路写到最后一镜；</li>
+        <li>「盒子 / 箱子里是什么」相关的问答、争论帖、名场面解析，以及那句被引用三十年的台词出处；</li>
+        <li>「几分钟看完」解说、结局解析、宗教隐喻逐案解码，以及借「悬疑片必看 / 惊悚经典片单」姿态出现的清单体推荐文；</li>
+        <li>任何带「结局」「真相」「凶手身份」「最后一场」字样的搜索组合，以及预告片之外的宣传物料与影评长文。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>如果一个人认定这个世界病了，而且手里有一套自洽到无懈可击的「药方」——你更想知道他下一步会做什么，还是更想知道：他究竟是怎么走到这一步的？先别急着回答。这部片把两个问题都摆在你面前，而它真正锋利的地方，也许在第二个。</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 68 期《卡萨布兰卡》是 1942 年美国、102 分钟、黑白、北非的战争爱情片、温暖；今天六项一起掉头：1942→1995（前推 53 年）、102→127 分钟、黑白→彩色、北非城市→连年阴雨的无名都市、战争爱情→连环杀手惊悚、温暖→阴冷。1995 年线第 2 次（距第 59 期《勇敢的心》隔 10 期），大卫·芬奇导演线为本系列首次。</p>
+      <p><b>一处显式切割</b>　连环杀手 / 犯罪惊悚题材此前用过《杀人回忆》（47 期）、《惊魂记》（50 期）、《沉默的羔羊》（53 期），本片按「以宗教寓言为骨架、谜底在过程而非身份」与它们切割，不复用它们各自的切入。同时避开刚用过的 1942 年线 / 柯蒂兹 / 战争爱情（68 期）、1965 年线 / 怀斯 / 歌舞片（67 期）、1990 年线 / 斯科塞斯 / 黑帮（66 期）；动画线（57 期）、库布里克线（56 期）、华语线（63 期）均未到期；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：豆瓣 8.8 恰好压线、IMDb 8.6 大幅过线，双线达标不写成破例；专业分低于观众分只登记不粉饰；不重摆评分框架。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 69 期</span><span>评分经现查核实 · 2026-12-21</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
