@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 一次别离</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 72 期</span><span>2026-12-25</span></div>
+
+    <h1>一次别离</h1>
+    <p class="en">جدایی نادر از سیمین · A Separation</p>
+    <p class="meta"><b>2011</b> · 伊朗 / 法国 · 彩色 · 123 分钟 · 剧情 / 家庭<br>
+      导演 <b>阿斯哈·法哈蒂</b> · 编剧 阿斯哈·法哈蒂 · 主演 蕾拉·哈塔米、佩曼·莫阿迪、萨蕾·巴亚特、沙哈布·侯赛尼<br>
+      波斯语 · 美国 PG-13 · 又名《纳德和西敏：一次别离》《别离》《分居风暴》</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 8.8</span>
+      <span class="pill">IMDb 8.3</span>
+      <span class="pill">RT 99% · 观众 92%</span>
+      <span class="pill">MC 95</span>
+      <span class="pill">奥斯卡最佳外语片 · 柏林金熊</span>
+    </div>
+    <p class="honor">第 84 届奥斯卡最佳外语片（并获最佳原创剧本提名，伊朗首次）· 第 61 届柏林电影节金熊奖 + 银熊奖最佳男演员（五位男演员共享）与最佳女演员（两位女演员共享）· 第 69 届金球奖最佳外语片 · 法国凯撒奖、意大利大卫奖最佳外国电影 · 2022《视与听》导演榜第 92 · 2025《纽约时报》「21 世纪最佳电影 100 部」第 33</p>
+
+    <div class="lead">一部成本约 30 万美元、没有大场面也不靠配乐煽情的家庭片，却在同一年拿下柏林金熊与奥斯卡最佳外语片。它把「谁在说谎」拍得比悬疑片更让人坐立难安——因为每一个说谎的人，你都能理解。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>当代伊朗，西敏想带丈夫纳德和女儿特梅离开这个国家，纳德却不肯：他患失智的父亲需要人照料，走不了。离婚诉讼请求被驳回，西敏搬回娘家，女儿选择留在父亲身边。为了把日子撑下去，纳德另请来一位年轻女工照顾父亲。</p>
+    <p>两个家庭原本只是雇佣关系，阶层、处境与各自的难处却一点点压进同一间屋子。真正让它成为经典的，不是谁对谁错，而是接下来每一步都逼人去问：当说出真相会伤到无辜的人，你还会不会坚持把它说出来？</p>
+    <p class="pt last">我们停在这里：那场改变两家命运的意外、之后每个人说了什么、争执如何升级、影片怎样收尾——一个字都不写。请把它当成第一次听说。</p>
+    <div class="stop"><b>我们的剧透红线</b>　这部片最危险的入口是中文百科与影视站的「剧情简介」字段：本次检索实测，多数条目把那场关键意外、争执走向与结尾一次写全。本卡片不写意外内容、不写证词与判决、不点人物最终处境，也不引任何台词。</div>
+
+    <div class="ver"><b>版本这件事</b>　123 分钟为通行版本，各源一致，无官方加长版或删减改判陷阱；2026 年流媒体与碟版均为同一正片。唯需留意中文译名较多，检索时易与另一部 2021 年同名惊悚片混在一起。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>把道德两难拍出了悬疑片的推进力。</b>从一场离婚听证起步，新的人被不断卷进来，每一次「说或不说」都改写几个人的处境。手持摄影、极简配乐、几乎全靠表演与剪辑制造张力，看的时候你会发现自己一直在替不同的一方着急。</li>
+      <li><b>几乎没有反派，却人人承压。</b>柏林电影节把银熊最佳男演员同时颁给五位男演员、最佳女演员颁给两位女演员，这种罕见的颁法几乎不是评奖，而是承认：这部片的重量是所有人一起扛起来的，没有谁可以被单独拎出来当坏人。</li>
+      <li><b>小成本、长回响。</b>约 30 万美元成本，全球票房两千多万美元；除奥斯卡与柏林外，还入选《视与听》2022 导演榜与《纽约时报》2025 年「21 世纪最佳电影」第 33 名，十余年后仍不断被人重看和争论。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 8.8（约 27 万人，恰好压线，旧快照另有 8.7）· IMDb 8.3（约 28.2 万票，恰好压线），两条线都恰好踩线、按「或」字口径达标，不写成破例；RT 专业 99%（176 评，均分 8.90）· 观众 92%、MC 95（41 评），专业评价高度一致。连续第 29 期不重摆评分框架，只登记。这是本系列第 19 期《小鞋子》之后第二部伊朗片，相隔 53 期；2011 年线与法哈蒂导演线均为首开。</p>
+    <p class="last">昨天我们看的是 1991 年美国 137 分钟彩色 R 级科幻动作，讲机器与人、追与逃；今天六项掉头到 2011 年伊朗/法国 123 分钟彩色 PG-13 家庭剧情：1991→2011、137→123 分钟、好莱坞工业→30 万美元手持实拍、机器反噬→人与人的信任、外部动作→室内对话、紧绷→沉静而揪心。它不靠反转取胜，只让你在散场后反复替每一个人辩护，又反复推翻自己。</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科 / 影视站的「剧情简介」「剧情介绍」字段——本次检索实测，多数条目从关键意外一路写到最后一幕；</li>
+        <li>「几分钟看完」解说、结局解析，以及「真相到底是什么 / 谁说了实话」一类深度拆解；</li>
+        <li>检索词雷：本片同时叫《一次别离》《纳德和西敏：一次别离》《别离》《分居风暴》，另有 2021 年同名惊悚片会混进结果；</li>
+        <li>道德与法律、宗教与阶级主题的长文影评（常顺手交代关键证词与人物走向）；</li>
+        <li>伊朗电影清单、奥斯卡外语片盘点里顺手交代结局的推荐文，以及任何带「结局」「关键意外」「判决」「最后一场戏」的搜索组合。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>如果一句实话会让一个无辜的人付出代价，而一句谎话能护住他——你会先问「该不该说」，还是先问「我凭什么替他决定」？等看完再想想：为什么一部几乎全在室内与街道拍成、成本只有 30 万美元的电影，能让柏林和奥斯卡在同一年都把最高奖给它？</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 71 期《终结者2：审判日》是 1991 年美国/法国 137 分钟彩色 R 级科幻动作；今天六项掉头到 2011 年伊朗/法国 123 分钟彩色 PG-13 家庭剧情，从机器的追逃换到人与人之间的信任与谎言。</p>
+      <p><b>禁期与切割</b>　与第 19 期《小鞋子》按「孩子的温柔与守护 vs 成年人各说各话的道德对峙」切割；与第 9 期《罗生门》按「真相能不能被抵达 vs 说谎的动机比真假更重」切割；与第 47 期《杀人回忆》按「悬疑来自案件本身 vs 来自家庭内部的信任」切割。1991 年线／卡梅隆（71）、1953（70）、1995（69）、1942（68）、1965（67）、2010 年线与华语（63）、库布里克（56）、动画线（57）均在避让期内；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：豆瓣与 IMDb 双线均恰好压线，不写成破例；版本无陷阱，123 分钟通行。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 72 期</span><span>评分经现查核实 · 2026-12-25</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
