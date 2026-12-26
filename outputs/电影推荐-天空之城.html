@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 天空之城</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 73 期</span><span>2026-12-26</span></div>
+
+    <h1>天空之城</h1>
+    <p class="en">天空の城ラピュタ · Castle in the Sky</p>
+    <p class="meta"><b>1986</b> · 日本 · 彩色 · 124 分钟 · 动画 / 奇幻 / 冒险<br>
+      导演・编剧 <b>宫崎骏</b> · 监制 高畑勋 · 配乐 久石让 · 配音 田中真弓、横泽启子、初井言荣、寺田农<br>
+      日语 · 美国 PG · 又名《天空之城拉普他》《空中城堡拉普他》</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 9.2 · 约 102.9 万人</span>
+      <span class="pill">IMDb 8.0</span>
+      <span class="pill">RT 96% · 观众 91%</span>
+      <span class="pill">MC 78</span>
+      <span class="pill">吉卜力工作室开山之作</span>
+    </div>
+    <p class="honor">1986 年 Animage 动漫大奖 · 1986 年《电影旬报》日本电影年度十佳第 8 · 日本每日电影奖大藤信郎奖 · 2006 年日本新媒体动漫艺术节「日本最佳动画电影」第 2 · 2008 年 Oricon 观众票选动画第 1 · 豆瓣电影 TOP250 第 42 位</p>
+
+    <div class="lead">1985 年 6 月，宫崎骏与高畑勋在铃木敏夫和德间书店支持下创立吉卜力工作室；翌年这部作品成为工作室公开的第一部剧场长片。它把「飞起来」画成了许多人童年里最轻、也最忘不掉的一件事——四十年过去，云海、飞艇与那座传说中的城，依然能让人一听见旋律就抬头。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>故事放在一个带蒸汽机械气息的虚构年代。矿山小镇的少年巴鲁偶然遇见从天而降的少女希达，她身上带着一块来历不明的矿石，而传说里浮在云上的古城「拉普达」，正与这块石头有关。很快，空贼一伙与军方都盯上了她，少年决定护送少女踏上寻找那座城的旅程。</p>
+    <p>追与逃一路从矿谷、飞艇延伸到云层之上。它用最干净的冒险外壳，慢慢把一个问题交到观众手上：当一件足以改变世界的古老力量终于近在眼前，人心会先看见宝藏，还是先看见责任？</p>
+    <p class="pt last">我们停在这里：他们有没有抵达、那座城后来怎样、每个人最后去了哪里——一个字都不写。请把它当成第一次听说。</p>
+    <div class="stop"><b>我们的剧透红线</b>　这部片最危险的入口是中文百科与影视站的「剧情介绍」字段：本次检索实测，有条目从相遇一路写到结尾动作，连那座城的最终去向一并交代。本卡片不写抵达之后的事、不写任何角色结局、不写任何台词，也不把曲名与具体场景配在一起说。</div>
+
+    <div class="ver"><b>版本这件事</b>　124 分钟为日本原版通行长度（IMDb 记 2 小时 4 分，无官方加长版或删减改判陷阱）。英文片名《Castle in the Sky》删去了原名中的「Laputa」一词，是片名本地化而非删片长；另有迪士尼英语配音版，建议首次看日语原声。内地曾于 1992 年公映译制片、2023 年 6 月 1 日修复重映。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>手绘把「飞行」画出了重量感。</b>云海、飞艇、滑翔翼、旧机器人与草木共生的废墟，机械的冷硬和风的柔软被放在同一张画面里。没有靠炫技堆特效，却让「往上看」这件事本身变成一种情绪，后来无数奇幻动画都还在它的影子里。</li>
+      <li><b>宫崎骏与久石让的起点。</b>本片是宫崎骏首部完全原创、没有原作改编的长片，灵感取自《格列佛游记》里的飞岛国，也吸收了早期动画里飞艇海盗的想象；高畑勋任监制，久石让自本片起成为宫崎骏所有长篇动画的固定配乐者，冒险的明快与一点说不出的苍凉始终并行。</li>
+      <li><b>孩子看见奇遇，大人看见分寸。</b>它把一座传说中的城同时写成诱惑与考题：谁都想找到它，但找到之后该怎么做，电影不急着替你回答。即便当年日本首轮票房并不理想，东映的观众满意度调查却高达 97.7%，录像带与后来的重映把它慢慢送进了几代人的记忆。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 9.2（约 102.9 万人，TOP250 第 42 位；2023 年重映时为 9.2／约 82 万人、第 48 位）· IMDb 8.0（约 20.2 万票，未过 8.3 线），按「或」字口径靠豆瓣单线达标，不写成破例；RT 专业 96% · 观众 91%、MC 78（仅 7 位影评人，老片回溯分样本小，按台账口径登记不硬凑）、Letterboxd 4.09（约 66 万评）。连续第 30 期不重摆评分框架，只登记。</p>
+    <p class="last">昨天我们看的是 2011 年伊朗/法国 123 分钟彩色 PG-13 家庭道德剧情，室内各说各话、压得人喘不过气；今天六项掉头到 1986 年日本 124 分钟彩色 G 级手绘奇幻冒险：2011→1986 回推 25 年、室内对峙→云海追逃、现实两难→纯真与想象、沉静揪心→轻盈明快、真人小成本→手绘动画。动画线自第 57 期后隔 16 期解禁，宫崎骏导演线与 1986 年线均为首开，日本线第 6 次；切入角度是「吉卜力开山之作的手绘飞行想象」，与第 31 期《城市之光》的无对白、第 57 期《机器人总动员》的声音设计显式切割。</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科 / 影视站的「剧情简介」「剧情介绍」字段——本次检索实测，部分条目把后半程与最后一幕一次写全；</li>
+        <li>「几分钟看完」解说、结局解析，以及「拉普达最后怎样 / 隐喻解读」一类影评与考据长文；</li>
+        <li>「名场面盘点」「经典台词合集」与把配乐、歌曲名配到具体画面上的怀旧向图文；</li>
+        <li>亲子片单、宫崎骏作品全集 ranked 清单与重映宣传物料里顺手交代结局的推荐语；</li>
+        <li>检索词雷：本片另译《天空之城拉普他》《空中城堡拉普他》，英文亦作《Laputa: Castle in the Sky》，还容易撞上同名歌曲、游戏与纪录片；避开「拉普达 最后」「结局」等搜索组合。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>如果一座只在传说里存在的城真的浮在云上，你第一反应会是先问「它里头有什么」，还是先问「谁配拿着它」？等看完再想想：为什么一部当年票房并不算成功的动画，会在近四十年后仍被不同年纪的人反复记起？</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 72 期《一次别离》是 2011 年伊朗/法国 123 分钟彩色 PG-13 家庭道德剧情；今天六项掉头到 1986 年日本 124 分钟彩色 G 级手绘奇幻冒险，从室内的人与人，换到云层上的少年与传说。</p>
+      <p><b>禁期与切割</b>　与第 3 期《千与千寻》按「吉卜力开山时的飞行冒险 vs 异世界成长与记忆」切割（宫崎骏导演线隔 70 期首度复用）；与第 31 期《城市之光》、第 57 期《机器人总动员》按「手绘飞行想象 vs 无对白／声音设计」切割。2011 年线与法哈蒂（72）、1991（71）、1953（70）、1995（69）、1942（68）、1965（67）、2010 年线与华语（63）、库布里克（56）均在避让期内；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：豆瓣单线过、IMDb 未过线，按「或」字达标不写成破例；版本无陷阱，124 分钟通行。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 73 期</span><span>评分经现查核实 · 2026-12-26</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
