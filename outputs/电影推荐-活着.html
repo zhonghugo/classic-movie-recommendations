@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 活着</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 74 期</span><span>2026-12-28</span></div>
+
+    <h1>活着</h1>
+    <p class="en">To Live</p>
+    <p class="meta"><b>1994</b> · 中国大陆 / 中国香港 · 彩色 · 132 分钟 · 剧情 / 家庭 / 历史<br>
+      导演 <b>张艺谋</b> · 编剧 芦苇、余华 · 主演 葛优、巩俐 · 摄影 吕乐 · 配乐 赵季平<br>
+      普通话 · 改编自余华同名小说 · 又名《人生》《Lifetimes》</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 9.3 · 约 99 万人</span>
+      <span class="pill">IMDb 8.3 · 约 2.3 万票</span>
+      <span class="pill">RT 86% · 观众 96%</span>
+      <span class="pill">戛纳评审团大奖</span>
+      <span class="pill">葛优戛纳最佳男演员</span>
+    </div>
+    <p class="honor">第 47 届戛纳电影节评审团大奖 · 最佳男演员 · 天主教人道精神奖 · 第 48 届英国电影学院奖最佳非英语片 · 第 52 届金球奖最佳外语片提名 · 豆瓣电影 TOP250 第 29 位</p>
+
+    <div class="lead">有些电影把时代拍成大事，有些电影让你看见大事落在一个普通人家里是什么样子。《活着》属于后者：它从一个败家子的糊涂写起，把笑声、皮影、饭桌和日子摆在你面前，再让几十年的风慢慢吹进来。它不急着讲道理，却让你在最后一刻仍记得——人不是被道理劝活的，是被一口饭、一句话、一个家牵着活的。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>故事从 20 世纪 40 年代说起。富家少爷福贵嗜赌，输掉家产后从一个被人伺候的人，变成必须自己讨生活的人。妻子家珍没有把他推出门，他也不再逃，靠一门皮影戏手艺重新撑起日子，学着做一个丈夫、父亲和普通人。</p>
+    <p>可安稳不是静止的。故事跟着这一家人走进往后的数十年，外部世界不断改变，小家庭也一次次被推到必须重新安排生活的位置。电影没有把福贵写成英雄，只写他怎样在命运面前继续做事：讨生活、照顾人、把下一顿饭吃完，把还能守住的守住。</p>
+    <p class="pt last">我们停在这里：不写这个家庭后来经历了什么、任何人最后的去向，也不写最后一场戏。请把它当成第一次听说。</p>
+    <div class="stop"><b>我们的剧透红线</b>　本片改编自余华同名小说，小说结局、角色年表、人物下场与影视站的完整剧情字段都会提前泄底。本卡片不写关键转折、不写任何角色结局、不写结尾动作，也不引用片中台词。</div>
+
+    <div class="ver"><b>版本这件事</b>　132 分钟为通行版本；IMDb 记 2 小时 13 分，属四舍五入口径差，没有需要另找的官方加长版或删减改判陷阱。首次观看建议选择普通话原声，别先看「几分钟看完」。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>葛优把「惨」演成了一个人，不是一个符号。</b>福贵有荒唐、有狼狈，也有仗义和韧性。葛优没有靠嚎啕大哭推动情绪，而是让一个小人物在一次次变故里继续说话、继续干活、继续把家撑起来；这种收着演的分量，正是他拿下戛纳最佳男演员的原因。</li>
+      <li><b>皮影戏是整部电影的第二套叙事。</b>光从幕后照过来，人影在幕布上翻腾、骑马、厮杀、唱旧故事。它既是福贵谋生的手艺，也把民间艺术的艳色与粗粝带进电影：热闹的皮影和安静的人世并置，越往后，越让人看见普通日子的珍贵。</li>
+      <li><b>改编不是照搬，而是换一副骨架。</b>余华的小说冷、狠、极简，张艺谋与芦苇把第一人称的生存独白，改成一家人可看可感的生活流程。家珍、凤霞、有庆等人物因此有了更具体的温度和行动，福贵也不再只是「活着」这个命题的讲述者，而是一个会让观众先笑出声、再心里一沉的人。</li>
+      <li><b>大历史始终留在人的背后。</b>电影不靠宏大的战场和议论解释时代，而让时代从家门口经过：饭桌、街道、戏台、屋里的灯。它最动人的地方不是「人战胜了命运」，而是人在无法选择风向的时候，仍然没有放弃把日子过下去的能力。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 9.3（约 99 万人，TOP250 第 29 位；本次检索不同快照约 98.9 万—99.3 万人，按低值登记）· IMDb 8.3（约 2.3 万票，恰好压线）· RT 专业 86%（约 21—23 评）· 观众 96% · Letterboxd 4.2—4.3。按「或」字口径双线达标，不写成破例；连续第 31 期不重摆评分框架，只登记。</p>
+    <p>昨天我们看的是 1986 年日本 124 分钟彩色 G 级手绘奇幻冒险，云海、飞艇与少年把想象力放得很轻；今天换成 1994 年中国大陆 / 中国香港 132 分钟彩色家庭历史剧情，从云层回到土地，从传说回到一家人的饭桌。动画线第 73 期刚用，本期换回真人剧情；华语线自第 63 期后隔 11 期解禁，张艺谋导演线与 1994 年线均为首开，池内《活着》正式启用。</p>
+    <p class="last">它值得一看，不是因为「经典」两个字，而是因为你会在福贵身上看见一种不声张的体面：生活拿走一样东西，他就想办法把剩下的重新摆好。看这样的电影，不是去求一个励志答案，而是重新理解——当人无法决定命运给什么牌时，怎样仍然把一手牌打得像个人。</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科、影视站的「剧情简介」「剧情介绍」与「分集剧情」式长字段——不少条目从中段一路写到最后；</li>
+        <li>余华同名小说的结局、人物年表、角色下场整理，以及「电影和小说的区别」类文章；</li>
+        <li>「几分钟看完」、结局解析、最后一场戏解析与「福贵最后怎样」类搜索组合；</li>
+        <li>经典台词合集、名场面混剪、演员访谈复盘，以及把片中曲名配到具体画面上的怀旧图文；</li>
+        <li>检索词雷：本片又名《人生》《Lifetimes》，英文片名《To Live》也容易撞上其他同名作品；搜索时避开「结局」「最后」「谁死了」等词。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>如果生活一再拿走你原以为理所当然的东西，你靠什么把第二天重新过起来？看完《活着》后，不妨再想想：电影为什么一直把「吃饭」和「皮影」放在最显眼的位置？</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 73 期《天空之城》是 1986 年日本 124 分钟彩色 G 级手绘奇幻冒险；本期六项掉头到 1994 年中国大陆 / 中国香港 132 分钟彩色家庭历史剧情，从云海上的传说回到一个家庭漫长的日常。</p>
+      <p><b>禁期与切割</b>　与第 6 期《美丽人生》、第 27 期《辛德勒的名单》按「普通家庭在时代里的日常 vs 集中营 / 战争中的极端处境」切割；与第 12 期《霸王别姬》按「一个家庭的数十年 vs 两位戏曲艺人的一生」切割。1986 年线与宫崎骏（73）、2011 年线与法哈蒂（72）、1991（71）、1953（70）、1995（69）、1942（68）、1965（67）、2010 年线与华语（63）、库布里克（56）均在避让期内；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：豆瓣大幅过线、IMDb 恰好压线，双线达标；版本无陷阱，132 分钟通行。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 74 期</span><span>评分经现查核实 · 2026-12-28</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
