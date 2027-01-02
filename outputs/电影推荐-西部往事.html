@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日电影推荐 · 西部往事</title>
+<style>
+  :root{
+    --bg:#0c0b10; --card:#15131c; --card2:#1b1824; --line:#2e2838;
+    --ink:#efe9df; --sub:#a9a2b4; --dim:#757083; --gold:#d8b26a;
+    --gold-soft:#f2dca8; --mint:#a98fb9; --red:#c98a86;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 18px 64px;background:
+      radial-gradient(900px 500px at 50% -8%,rgba(216,178,106,.10),transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto}
+  .card{background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.45)}
+  .topbar{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .inner{padding:38px 44px 42px}
+  .kicker{font-size:12px;letter-spacing:.22em;color:var(--gold);
+    text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+  .kicker span:last-child{color:var(--dim);letter-spacing:.12em}
+  h1{margin:22px 0 4px;font-size:38px;line-height:1.25;letter-spacing:.02em;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-style:italic;
+    font-size:19px;color:var(--gold-soft);margin:0 0 18px}
+  .meta{font-size:13.5px;color:var(--sub);margin:0 0 20px}
+  .meta b{color:var(--ink);font-weight:600}
+  .scores{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .pill{background:rgba(216,178,106,.09);border:1px solid rgba(216,178,106,.28);
+    color:var(--gold-soft);border-radius:999px;padding:5px 13px;font-size:12.5px;
+    letter-spacing:.02em;white-space:nowrap}
+  .honor{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+  .lead{margin:26px 0 0;padding:18px 20px;background:rgba(169,143,185,.07);
+    border-left:2px solid var(--mint);border-radius:0 10px 10px 0;
+    font-size:15.5px;color:var(--ink)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  h2{font-size:13px;letter-spacing:.16em;color:var(--gold);margin:0 0 12px;
+    font-weight:600;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:16px;height:1px;background:var(--gold);display:inline-block}
+  p{margin:0 0 14px;font-size:15px;color:var(--ink)}
+  p.last{margin-bottom:0}
+  .pt{color:var(--sub);font-size:14.5px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:0 0 14px;padding-left:4px;font-size:15px}
+  ol li:last-child{margin-bottom:0}
+  ol li b{color:var(--gold-soft);font-weight:600}
+  .stop{margin-top:16px;padding:13px 16px;border:1px dashed rgba(201,138,134,.5);
+    border-radius:10px;background:rgba(201,138,134,.05);
+    font-size:13.5px;color:var(--sub)}
+  .stop b{color:var(--red);font-weight:600}
+  .ver{margin-top:22px;padding:14px 18px;border:1px solid rgba(216,178,106,.30);
+    border-radius:10px;background:rgba(216,178,106,.045);font-size:13.5px;color:var(--sub)}
+  .ver b{color:var(--gold-soft);font-weight:600}
+  .no-spoiler{margin-top:26px;padding:18px 20px;border:1px solid var(--line);
+    border-radius:12px;background:rgba(255,255,255,.02)}
+  .no-spoiler h2{margin-bottom:10px}
+  .no-spoiler p{font-size:13.5px;color:var(--sub);margin:0 0 8px}
+  .no-spoiler ul{margin:6px 0 0;padding-left:18px}
+  .no-spoiler li{font-size:13.5px;color:var(--sub);margin-bottom:5px}
+  .question{margin-top:28px;padding:20px 22px;border-radius:12px;
+    background:linear-gradient(120deg,rgba(216,178,106,.10),rgba(216,178,106,.02));
+    border:1px solid rgba(216,178,106,.22)}
+  .question .q{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0 0 10px}
+  .question p{font-size:15px;margin:0;color:var(--ink)}
+  .echo{margin-top:22px;font-size:13.5px;color:var(--dim);line-height:1.8}
+  .echo b{color:var(--sub);font-weight:600}
+  .echo p{margin:0 0 8px;font-size:13.5px;color:var(--dim)}
+  .echo p:last-child{margin-bottom:0}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+  @media(max-width:600px){
+    body{padding:20px 12px 40px}
+    .inner{padding:26px 22px 30px}
+    h1{font-size:30px}
+    .en{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <div class="topbar"></div>
+  <div class="inner">
+
+    <div class="kicker"><span>每日经典 · 第 78 期</span><span>2027-01-02</span></div>
+
+    <h1>西部往事</h1>
+    <p class="en">C'era una volta il West · Once Upon a Time in the West</p>
+    <p class="meta"><b>1968</b> · 意大利 / 美国 · 彩色 · 165 分钟（国际通行版，见版本提醒）· 西部 / 剧情（PG-13）<br>
+      导演 <b>赛尔乔·莱昂内</b> · 编剧 莱昂内、塞尔焦·多纳蒂、达里奥·阿基多、贝纳尔多·贝尔托卢奇 · 主演 亨利·方达、查尔斯·布朗森、克劳迪娅·卡汀娜、杰森·罗巴兹、加布里埃莱·费泽蒂<br>
+      摄影 托尼诺·戴利·科利 · 配乐 恩尼奥·莫里康内 · 美术 卡洛·西米 · 又名《狂沙十万里》（台）·《万里狂沙万里仇》（港）</p>
+
+    <div class="scores">
+      <span class="pill">豆瓣 8.7 · 约 6.1 万人</span>
+      <span class="pill">IMDb 8.5 · 约 39.1 万票（TOP250 第 54）</span>
+      <span class="pill">RT 96% · 观众 94%</span>
+      <span class="pill">MC 82 · 9 评</span>
+      <span class="pill">Letterboxd 4.39 · 约 27 万</span>
+    </div>
+    <p class="honor">1968-12-21 意大利首映 · 1969-05-28 美国公映 · 1969 意大利大卫奖最佳制作、银丝带奖最佳配乐与最佳男配提名 · 2009 入选美国国家影片登记册 · 《时代》20 世纪百大电影 · Empire 2008 五百佳第 14（西部片第 1）· 2012《视与听》影评人第 78 / 导演第 44 · 预算约 500 万美元 / 全球约 534 万美元（当年北美票房失利，后世封神）</p>
+
+    <div class="lead">新年的第一天，推荐一部把「慢」拍成史诗的电影。片名直译是「从前在西部」——它拍的不是西部的凯旋，而是一个时代如何退场。昨天是 202 分钟对白密集的黑帮家族悲剧，今天换成荒漠、风声、极长的凝视和几乎不说话的人：莱昂内用近三个小时证明，西部片最动人的部分未必是拔枪，而是拔枪之前那阵让人屏住呼吸的安静。</div>
+
+    <hr>
+
+    <h2>剧情梗概</h2>
+    <p>一条铁路正穿过西部荒漠，沿线一块土地与它的水源，把几股互不相识的力量慢慢牵到一处。</p>
+    <p>一个刚从远方抵达小镇、打算重新开始生活的女人；一个沉默寡言、从不提自己来处的陌生人；还有一股随着铁轨不紧不慢向前推进的势力。风沙、车站、木板与等待，把他们的路径一次次交错。</p>
+    <p class="pt last">我们停在这里：不写谁站在哪一边、不写任何一场对峙的来由与输赢、不写开场那段长镜头究竟在等什么，也不写结尾出现了什么。请把它当成第一次听说。</p>
+    <div class="stop"><b>我们的剧透红线</b>　本片最危险的不是「结局」两个字，而是几段被反复引用的名场面与隐喻解码：开场的漫长等待、一次反类型的选角、结尾意象的象征解释。百科「剧情简介」和几分钟解说几乎必然把这几处一并交代，卡片一律不碰。</div>
+
+    <div class="ver"><b>版本与观看前提</b>　本片存在真实版本陷阱：<b>145 分钟美国公映版</b>（当年试映被嫌太长太慢，删去约 20 分钟，段落衔接与人物动机出现断层）、<b>165 分钟国际通行／修复版</b>、以及 <b>171–175 分钟意大利加长版</b>（各资料库口径不一）。入门优先选 165 分钟修复版，避开 145 分钟版；「最长」也不等于唯一满意的版本。另外请留足整块安静时间，节奏极慢、对白极少，不适合倍速或边刷手机边看。</div>
+
+    <hr>
+
+    <h2>亮点所在</h2>
+    <ol>
+      <li><b>把「等待」拍成了戏剧本身。</b>开场很长一段几乎不靠对白，风声、水滴、铁轨、扳指声和一张张放大的脸撑起全部张力；极近的特写与极远的荒漠交替出现，像歌剧里的慢板与休止符。它敢让镜头停在那儿，等你自己把情绪等出来。</li>
+      <li><b>莫里康内的配乐是第二条叙事线，不是背景。</b>主题旋律与几个声音母题贯穿全片，口琴、鞭响、汽笛与风声被织进编曲里。当年北美嫌它慢，这支音乐却成了影史最被记住的西部配乐之一（曲名一律不写，免得先于故事到达）。</li>
+      <li><b>一次推翻类型惯例的选角。</b>一位以正派形象在好莱坞立了几十年的演员，接下与观众预期截然相反的角色——光是这个决定，就把传统西部片「好人坏人一眼可辨」的默契掀翻了，也让整部片的道德坐标始终悬着。</li>
+      <li><b>它是西部片的悼词，不是复制品。</b>编剧名单里同时有阿基多与贝托鲁奇；旧式个人传奇与正在推进的铁路资本被并置在同一片尘土里。上映时票房失利、影评两极，几十年后却被《时代》、Empire 与美国国家影片登记册先后追认，常被称为「影史最伟大的西部片」。</li>
+    </ol>
+
+    <hr>
+
+    <h2>为什么值得一看</h2>
+    <p>先看分数：豆瓣 8.7（约 6.1 万人，2025-02 快照；另有 8.6 旧快照）· IMDb 8.5（约 39.1 万票，TOP250 第 54）· RT 96%（67–68 评，均分 9.1–9.2）· 观众 94% · MC 82（仅 9 评，老片回溯小样本只登记）· Letterboxd 4.39（约 27 万）。IMDb 单线过 8.3 线、豆瓣未过 8.8 线，按「或」字口径达标、不写成破例；连续第 35 期不重摆评分框架，只如实登记。</p>
+    <p>昨天是 1974 年美国 202 分钟彩色黑帮家族悲剧，今天是 1968 年意大利／美国 165 分钟彩色西部史诗：回推 6 年 · 缩短 37 分钟 · 科波拉换莱昂内 · 室内权力对峙换荒漠静默等待 · 家族继承换时代落幕。1968 年线第 2 次（距第 18 期《2001 太空漫游》隔 60 期）、莱昂内导演线与西部片线均第 2 次（距第 48 期《黄金三镖客》隔 30 期）、意大利线第 5 次；与第 48 期按「三人围绕一箱金子的机巧 vs 一个时代谢幕的舒缓」切割，与第 44 期《阿拉伯的劳伦斯》「把空拍成最贵的东西」按真实历史人物史诗 vs 类型片告别仪式切割。</p>
+    <p class="last">它值得一看，是因为它肯把时间还给观众。当几乎所有电影都急着解释、急着推进，莱昂内让你盯着一张脸、一阵风、一段铁轨，从容到近乎固执。当年它在北美坐不住，今天却再也拍不出这种「慢得有分量」——新年第一天不赶时间，正好拿它开个头。</p>
+
+    <div class="no-spoiler">
+      <h2>请替我守住这几条</h2>
+      <p>看之前，下面几类东西比「结局」两个字危险得多，别点开：</p>
+      <ul>
+        <li>中文百科、影视站的「剧情简介」「详细剧情」「角色介绍」长字段——多条从开场一路写到最后一镜，并直接点明人物立场；</li>
+        <li>「隐喻解析」「结尾意象象征」「影史最伟大结尾」一类解码长文与主题盘点；</li>
+        <li>开场长段落的片段解说、名场面混剪、以及以「反派颠覆」为标题的选角专题（标题本身就会泄掉立场）；</li>
+        <li>名台词合集、被引用最多的金句与「最狠的几句对白」；</li>
+        <li>版本对照考据帖（「美国版删了什么」常顺带写出关键去向）；检索词雷：一名三译，且易与「往事」系列另两部串片，搜索请带上「1968」或原名。</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">看之前，可以先想一个问题</p>
+      <p>当一样东西正在不可逆地退场时，你觉得最能留住它的，是拼命抓住，还是安静地目送？看完后再想：一部电影如果故意让你「等」，它到底在等什么？</p>
+    </div>
+
+    <div class="echo">
+      <p><b>接上一期</b>　第 77 期《教父2》是 1974 年美国 202 分钟彩色黑帮家族悲剧；本期是 1968 年意大利／美国 165 分钟彩色西部史诗，年代 · 片长 · 国别 · 导演 · 类型气质 · 叙事节奏一次换气质。</p>
+      <p><b>禁期与切割</b>　1974 年线／科波拉／黑帮家族母题均避开；1997（75）· 1994 与华语（74）· 1986 与宫崎骏（73）· 2011 与法哈蒂（72）· 1991（71）· 1953（70）· 1995（69）· 1942（68）· 1965（67）· 1927 与默片（76）· 库布里克（56）均在避让期；搏击俱乐部与肖申克仍留收尾。</p>
+      <p>评分如实登记：IMDb 8.5 单线达标、豆瓣 8.7 未过 8.8 线；RT 96% / MC 82，专业与观众同向。存在 145 分钟删减版陷阱，优先 165 分钟修复版。</p>
+    </div>
+
+    <footer><span>每日一部经典 · 第 78 期</span><span>评分经现查核实 · 2027-01-02</span></footer>
+
+  </div>
+</div>
+</div>
+</body>
+</html>
